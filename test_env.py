@@ -10,7 +10,7 @@ Requires CPLEX_PATH to be set (see README.md) if 'exact_cplex' is included
 in METHODS_PER_CASE.
 """
 
-from Test_main import run_tsp
+from test_main import run_tsp
 from instance_generators import (generate_case1, generate_case2,
                                   generate_case3, is_feasible)
 import json
@@ -34,7 +34,7 @@ CASES_TO_RUN = [1, 2, 3]
 METHODS_PER_CASE = {
     1: ['nearest', '2-opt', 'q-learning', 'exact_cbc', 'exact_cplex'],
     2: ['nearest', '2-opt', 'q-learning', 'exact_cbc', 'exact_cplex'],
-    3: ['nearest', 'exact_cbc', 'exact_cplex'],
+    3: ['nearest', 'clustered-2-opt', 'exact_cbc', 'exact_cplex'],
 }
 
 # ── Case 3 (BTSP Cluster) component-family distribution ───────────────────────
@@ -72,7 +72,7 @@ INSTANCE_CONFIGS = [
 
 # ── Output base directory ──────────────────────────────────────────────────────
 # Must match BASE_DIR used by aggregate_results.py and convert_to_tsplib.py.
-BASE_DIR = "Experiment Results All Cases v2"
+BASE_DIR = "Experiment Results All Cases"
 
 # ══════════════════════════════════════════════════════════════════════════════
 # ── END OF CONFIGURATION ──────────────────────────────────────────────────────

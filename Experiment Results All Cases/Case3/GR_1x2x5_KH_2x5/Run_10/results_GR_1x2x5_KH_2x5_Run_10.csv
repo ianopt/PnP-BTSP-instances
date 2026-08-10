@@ -1,4 +1,5 @@
 Gravity Rack,Kit Holder,Run,Method,Cost,Exec time,Optimality Gap (%)
-1x2x5,2x5,10,Nearest,252431,0.1721,3.17
-1x2x5,2x5,10,Exact_cbc,244679,156.3972,
-1x2x5,2x5,10,Exact_cplex,244679,64.0522,
+1x2x5,2x5,10,Nearest,245116,0.2251,3.54
+1x2x5,2x5,10,Clustered-2-opt,245116,0.106,3.54
+1x2x5,2x5,10,Exact_cbc,236744,107.604,
+1x2x5,2x5,10,Exact_cplex,236744,66.9419,

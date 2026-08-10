@@ -5,7 +5,7 @@ import glob
 # ── Configuration ──────────────────────────────────────────────────────────────
 # Must match the base output directory used when generating results
 # (see Test_Env.py's BASE_DIR). Update if you used a different folder name.
-BASE_BASE_DIR = "Experiment Results All Cases v2"
+BASE_BASE_DIR = "Experiment Results All Cases"
 CASES = [1, 2, 3]  # 1 = BTSP Full, 2 = BTSP Single, 3 = BTSP Cluster
 # ──────────────────────────────────────────────────────────────────────────────
 

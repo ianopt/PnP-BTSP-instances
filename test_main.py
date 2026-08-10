@@ -12,7 +12,12 @@ from reinforcement_learning_method import *
 from exact_method import *
 import pulp
 
-CPLEX_PATH = '/Users/konstantinosgiannakos/Applications/CPLEX_Studio2212/cplex/bin/arm64_osx/cplex'
+# Path to the local CPLEX binary. Edit this to match your installation,
+# or export CPLEX_PATH in your environment. Required only for 'exact_cplex'.
+CPLEX_PATH = os.environ.get(
+    'CPLEX_PATH',
+    '/Applications/CPLEX_Studio2212/cplex/bin/arm64_osx/cplex'
+)
 
 import uuid, tempfile
 

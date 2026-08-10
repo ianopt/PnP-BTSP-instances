@@ -21,20 +21,27 @@ referenced in the paper.
 
 The pipeline solves the **Bipartite Traveling Salesman Problem (BTSP)**
 formulated in the paper for robotic Pick-and-Place (PnP) kitting
-operations, across three compatibility-graph structures:
+operations, across three compatibility-graph cases:
 
 | Paper name | Internal case ID | Description |
 |---|---|---|
-| **BTSP Full** (Full Placing Node Compatibility) | Case 1 | Complete bipartite graph — every GR position compatible with every KH position |
-| **BTSP Single** (Single Placing Node Compatibility) | Case 2 | Perfect one-to-one GR↔KH matching |
-| **BTSP Cluster** (Cluster Placing Node Compatibility) | Case 3 | Family-based sparse compatibility, GR positions grouped by column |
+| **BTSP-Full** (Full Placing Node Compatibility) | Case 1 | Complete bipartite graph — every GR node compatible with every KH node |
+| **BTSP-Single** (Single Placing Node Compatibility) | Case 2 | Perfect one-to-one GR↔KH matching |
+| **BTSP-Cluster** (Cluster Placing Node Compatibility) | Case 3 | Cluster-based sparse compatibility, GR nodes grouped by column |
 
-Four solution methods are implemented and benchmarked:
-- **Exact IP** — solved via both CBC (open-source) and CPLEX (commercial), with iterative subtour elimination (Section 5.1)
-- **Nearest Neighbor (NN)** — standard construction heuristic (Section 5.2.1)
-- **2-opt** — local search refinement, applicable to BTSP Full only (Section 5.2.1)
-- **Adjusted Nearest Neighbor (ANN)** — MRV-priority variant of NN for BTSP Cluster (Section 5.2.2)
-- **Q-learning** — tabular RL approach (Section 5.2.3)
+Five solution methods are implemented and benchmarked:
+
+| Method | Method string | Applies to | Paper |
+|---|---|---|---|
+| **Exact IP** — CBC and CPLEX, with iterative subtour elimination | `exact_cbc`, `exact_cplex` | all cases | Section 5.1 |
+| **Nearest Neighbor (NN)** — standard construction heuristic | `nearest` | BTSP-Full | Section 5.2.1 |
+| **2-opt** — local search with sub-path reversal | `2-opt` | BTSP-Full | Section 5.2.1 |
+| **Adjusted Nearest Neighbor (adjNN)** — NN with cluster pruning and MRV priority | `nearest` (with `experiment_case` 2 or 3) | BTSP-Single, BTSP-Cluster | Section 5.2.2 |
+| **Clustered 2-opt (C2-opt)** — in-place exchange of two same-cluster KH nodes | `clustered-2-opt` | BTSP-Cluster | Section 5.2.2 |
+| **Q-learning** — tabular RL approach | `q-learning` | BTSP-Full, BTSP-Single | Section 5.2.3 |
+
+`nearest` selects the standard NN for `EXPERIMENT_CASE = 1` and adjNN for
+`EXPERIMENT_CASE = 2` or `3`; the two share one method string.
 
 ---
 
@@ -42,20 +49,24 @@ Four solution methods are implemented and benchmarked:
 
 ```
 .
-├── Test_Env.py                     # Main entry point — runs the full experiment suite
-├── run_single_instance.py          # Run a single instance for quick testing/debugging
-├── Test_main.py                    # Core orchestration: runs all requested methods on one instance
-├── exact_method.py                 # Exact IP model + iterative subtour elimination (Section 5.1)
-├── heuristic_methods.py            # NN, 2-opt, and ANN (Section 5.2.1 / 5.2.2)
+├── test_env.py                      # Main entry point — runs the full experiment suite
+├── run_single_instance.py           # Run a single instance for quick testing/debugging
+├── test_main.py                     # Core orchestration: runs all requested methods on one instance
+├── exact_method.py                  # Exact IP model + iterative subtour elimination (Section 5.1)
+├── heuristic_methods.py             # NN, 2-opt, adjNN and C2-opt (Sections 5.2.1–5.2.2)
 ├── reinforcement_learning_method.py # Q-learning implementation (Section 5.2.3)
-├── graph_creation.py               # Builds the directed bipartite graph from a distance matrix
-├── instance_generators.py          # Generates BTSP Full / Single / Cluster instances
-├── parse_json.py                   # Instance I/O: JSON and TSPLIB (.tsp) loading
-├── convert_to_tsplib.py            # Converts generated JSON instances to TSPLIB format
-├── aggregate_results.py            # Aggregates per-run CSVs into summary Excel workbooks
-├── exact_lp_relaxation_test.py     # LP relaxation / integrality gap diagnostic (see below)
+├── graph_creation.py                # Builds the directed bipartite graph from a distance matrix
+├── instance_generators.py           # Generates BTSP-Full / -Single / -Cluster instances
+├── parse_json.py                    # Instance I/O: JSON and TSPLIB (.tsp) loading
+├── convert_to_tsplib.py             # Converts generated JSON instances to TSPLIB format
+├── aggregate_results.py             # Aggregates per-run CSVs into summary Excel workbooks
+├── exact_lp_relaxation_test.py      # LP relaxation / integrality gap diagnostic (see below)
+├── Experiment Results All Cases/  # Pre-generated instances and results shipped with the repo
 └── README.md
 ```
+
+File names are lower-case (`test_env.py`, `test_main.py`); on case-sensitive
+filesystems they must be invoked exactly as written above.
 
 ---
 
@@ -79,21 +90,19 @@ pip install pulp pandas numpy networkx matplotlib openpyxl
 
 ### 1. CPLEX (optional)
 
-If you have a CPLEX installation and want to reproduce the CBC-vs-CPLEX
-comparison (Section 7), set the `CPLEX_PATH` environment variable to your
-local CPLEX binary:
+To reproduce the CBC-vs-CPLEX comparison (Section 6), set the `CPLEX_PATH`
+constant at the top of `test_main.py` to your local CPLEX binary:
 
-```bash
+```python
 # macOS example
-export CPLEX_PATH=/Applications/CPLEX_Studio2212/cplex/bin/arm64_osx/cplex
+CPLEX_PATH = '/Applications/CPLEX_Studio2212/cplex/bin/arm64_osx/cplex'
 
 # Linux example
-export CPLEX_PATH=/opt/ibm/ILOG/CPLEX_Studio2212/cplex/bin/x86-64_linux/cplex
+CPLEX_PATH = '/opt/ibm/ILOG/CPLEX_Studio2212/cplex/bin/x86-64_linux/cplex'
 ```
 
-If `CPLEX_PATH` is not set, any method list including `'exact_cplex'` will
-raise a clear `EnvironmentError` rather than failing silently. Omit
-`'exact_cplex'` from your methods list to run CBC-only.
+If CPLEX is not available, simply omit `'exact_cplex'` from your methods
+list; every other method runs unchanged.
 
 ### 2. Verify the install
 
@@ -101,9 +110,9 @@ raise a clear `EnvironmentError` rather than failing silently. Omit
 python run_single_instance.py
 ```
 
-This runs a single small BTSP Full instance through all five methods and
-prints the cost/execution time for each — a quick way to confirm your
-environment is set up correctly before launching the full suite.
+This runs a single small BTSP-Full instance (10×10) through the exact and
+heuristic methods and prints the cost and execution time for each — a quick
+way to confirm your environment before launching the full suite.
 
 ---
 
@@ -112,9 +121,9 @@ environment is set up correctly before launching the full suite.
 Edit the configuration block at the top of `run_single_instance.py`:
 
 ```python
-INPUT_FILE  = "path/to/input_instance.tsp"   # or .json
+INPUT_FILE  = "Experiment Results All Cases/Case1/GR_1x2x5_KH_2x5/Run_1/input_GR_1x2x5_KH_2x5_Run_1.tsp"
 OUTPUT_FILE = "output_single_run.json"
-EXPERIMENT_CASE = 1   # 1 = BTSP Full, 2 = BTSP Single, 3 = BTSP Cluster
+EXPERIMENT_CASE = 1   # 1 = BTSP-Full, 2 = BTSP-Single, 3 = BTSP-Cluster
 METHODS = ['nearest', '2-opt', 'q-learning', 'exact_cbc', 'exact_cplex']
 ```
 
@@ -124,51 +133,64 @@ Then run:
 python run_single_instance.py
 ```
 
-`EXPERIMENT_CASE` determines which Nearest Neighbor variant is used
-(standard NN for BTSP Full/Single, ANN for BTSP Cluster) — it does not
-change the instance file itself, since the compatibility structure is
-already baked into which edges exist in the instance's distance matrix.
+`EXPERIMENT_CASE` determines which construction heuristic is used —
+standard NN for BTSP-Full, adjNN for BTSP-Single and BTSP-Cluster. It does
+not change the instance file itself, since the compatibility structure is
+already encoded in which edges exist in the instance's distance matrix.
+
+For a BTSP-Cluster instance, use:
+
+```python
+INPUT_FILE = "Experiment Results All Cases/Case3/GR_1x2x5_KH_2x5/Run_1/input_GR_1x2x5_KH_2x5_Run_1.json"
+EXPERIMENT_CASE = 3
+METHODS = ['nearest', 'clustered-2-opt', 'exact_cbc']
+```
 
 ---
 
 ## Reproducing the full experiment suite
 
-`Test_Env.py` is the main entry point used to generate the results behind
-Tables 1–4 (Section 7). Edit the `CONFIGURATION` block at the top:
+`test_env.py` is the main entry point used to generate the results behind
+Tables 3–6 (Section 6). Edit the `CONFIGURATION` block at the top:
 
 ```python
 CASES_TO_RUN = [1, 2, 3]
 METHODS_PER_CASE = {
     1: ['nearest', '2-opt', 'q-learning', 'exact_cbc', 'exact_cplex'],
-    2: ['nearest', '2-opt', 'q-learning', 'exact_cbc', 'exact_cplex'],
-    3: ['nearest', 'exact_cbc', 'exact_cplex'],
+    2: ['nearest', 'q-learning', 'exact_cbc', 'exact_cplex'],
+    3: ['nearest', 'clustered-2-opt', 'exact_cbc', 'exact_cplex'],
 }
 N_RUNS = 10
-INSTANCE_CONFIGS = [ ... ]   # 18 sizes, 10x10 through 500x500
-BASE_DIR = "Experiment Results All Cases v2"
+INSTANCE_CONFIGS = [ ... ]   # 18 sizes
+BASE_DIR = "Experiment Results All Cases"
 ```
 
 Then run:
 
 ```bash
-python Test_Env.py
+python test_env.py
 ```
 
+Note that `2-opt` applies only to Case 1: under compatibility constraints a
+sub-path reversal re-pairs GR and KH nodes of different component types, so
+no feasible 2-opt move exists (Section 5.2.2). Case 3 uses `clustered-2-opt`
+instead; Case 2 uses adjNN alone.
+
 **Note on scale:** the full 18-size × 3-case × 10-run suite is
-computationally heavy at the largest sizes (the 300×300 BTSP Single
+computationally heavy at the largest sizes (the 300×300 BTSP-Single
 instance alone takes on the order of 20+ minutes per run with CBC — see
-Table 3 in the paper). Consider trimming `INSTANCE_CONFIGS` and `N_RUNS`
+Table 5 in the paper). Consider trimming `INSTANCE_CONFIGS` and `N_RUNS`
 for a quick smoke test before committing to a full overnight run.
 
-For the **unequal-set instances** (Table 2, BTSP Full only, |A| > |B|),
+For the **unequal-set instances** (Table 4, BTSP-Full only, |A| > |B|),
 call `instance_generators.generate_case1()` directly with asymmetric GR
-and KH position lists — `Test_Env.py`'s default configuration only covers
-equal-set instances.
+and KH position lists — the default configuration of `test_env.py` only
+covers equal-set instances.
 
 ### Output structure
 
 ```
-Experiment Results All Cases v2/
+Experiment Results All Cases/
 ├── Case1/
 │   └── GR_1x2x5_KH_2x5/
 │       └── Run_1/
@@ -195,8 +217,8 @@ each with five sheets: raw data, per-instance mean/std summary, a
 cost/gap/time pivot table, a paper-table-formatted view, and a CBC-vs-CPLEX
 solver comparison with speedup ratios.
 
-`BASE_BASE_DIR` in `aggregate_results.py` must match `BASE_DIR` in
-`Test_Env.py` (both default to `"Experiment Results All Cases v2"`).
+The base directory constant in `aggregate_results.py` must match `BASE_DIR`
+in `test_env.py` (both default to `"Experiment Results All Cases"`).
 
 ---
 
@@ -209,32 +231,33 @@ can be converted to TSPLIB format (`FULL_MATRIX` explicit-weight format):
 python convert_to_tsplib.py
 ```
 
-This recursively finds all `input_*.json` files under `BASE_DIR` and
+This recursively finds all `input_*.json` files under the base directory and
 writes a matching `.tsp` file alongside each one, without modifying the
-original JSON. `.tsp` files can be loaded directly by `run_single_instance.py`
-and `Test_Env.py` via `parse_json.load_instance()`, which auto-detects the
-file format from its extension.
+original JSON. Incompatible GR→KH pairs are encoded with a large penalty
+weight, preserving the compatibility-induced sparsity. `.tsp` files can be
+loaded directly by `run_single_instance.py` and `test_env.py` via
+`parse_json.load_instance()`, which auto-detects the format from the file
+extension.
 
 ---
 
 ## LP relaxation / integrality gap diagnostic
 
 `exact_lp_relaxation_test.py` is a standalone diagnostic that solves the
-**root LP relaxation** of the exact IP model (Section 5.1, constraints
-(2)–(5), without subtour-elimination constraint (6)) using CPLEX, and
-compares it against the proven IP optimum to report the integrality gap.
-This supports the discussion of solution tightness referenced in the
-reviewer response letter and is not required to reproduce the paper's
-main tables.
+**root LP relaxation** of the exact IP model (Section 5.1, without the
+subtour-elimination constraints) using CPLEX, and compares it against the
+proven IP optimum to report the integrality gap. It supports the discussion
+of formulation tightness in the response to reviewers and is not required to
+reproduce the paper's main tables.
 
 ```bash
 python exact_lp_relaxation_test.py
 ```
 
-Requires `CPLEX_PATH` to be set. Edit `INSTANCE_CONFIGS` (single-run mode)
-or `AVERAGED_INSTANCE_CONFIGS` + `USE_AVERAGING = True` (10-run averaged
-mode, using `build_run_paths()`) at the bottom of the file to select which
-instances to check.
+Requires CPLEX. Edit `INSTANCE_CONFIGS` (single-run mode) or
+`AVERAGED_INSTANCE_CONFIGS` together with `USE_AVERAGING = True` (10-run
+averaged mode, using `build_run_paths()`) at the bottom of the file to
+select which instances to check.
 
 ---
 
@@ -252,18 +275,24 @@ Instances are stored as JSON with the following structure:
     "start_node": "0.0",
     "end_node": "0.0.0",
     "distanceMatrix": [
-      {"edge": "(1.1.1, 1.1)", "distance": 14532},
-      ...
+      {"edge": "(1.1.1, 1.1)", "distance": 14532}
     ]
   }
 }
 ```
 
 Node naming convention:
+
 - `0.0` — depot (fixed start node)
 - `0.0.0` — return node (fixed end node)
-- `row.col.component` (3-part) — GR (gravity rack / picking) positions
-- `holder.block` (2-part) — KH (kit holder / placing) positions
+- `row.col.component` (3-part) — GR (gravity rack / picking) nodes
+- `holder.block` (2-part) — KH (kit holder / placing) nodes
+
+An edge is present in `distanceMatrix` only if it is feasible. For
+BTSP-Single and BTSP-Cluster the incompatible GR→KH edges are therefore
+simply absent, while every KH→GR edge is present. Case 3 instances also
+carry a `component_types` block recording the cluster of each GR and KH
+node.
 
 ---
 
@@ -277,5 +306,4 @@ header in each source file, or
 ## Citation
 
 If you use this code, please cite the paper referenced at the top of this
-README. A full citation will be added here once the manuscript is
-accepted.
+README. A full citation will be added here once the manuscript is accepted.

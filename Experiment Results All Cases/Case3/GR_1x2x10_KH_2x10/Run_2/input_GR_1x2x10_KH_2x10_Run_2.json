@@ -1,7 +1,7 @@
 {
     "route": "robot-pick-seq-opt",
-    "uuid": "3eedb15e-a2de-459d-9a5d-d3e61dc534c2",
-    "generated_at": 1782300952,
+    "uuid": "d77af9e7-c5fc-45d5-8502-132799745140",
+    "generated_at": 1783858623,
     "data": {
         "method": "all",
         "start_node": "0.0",
@@ -9,2563 +9,2563 @@
         "distanceMatrix": [
             {
                 "edge": "(1.1.1, 1.1)",
-                "distance": 14409
+                "distance": 12304
             },
             {
                 "edge": "(1.1, 1.1.1)",
-                "distance": 14409
-            },
-            {
-                "edge": "(1.1.1, 1.2)",
-                "distance": 15181
+                "distance": 12304
             },
             {
                 "edge": "(1.2, 1.1.1)",
-                "distance": 15181
-            },
-            {
-                "edge": "(1.1.1, 1.3)",
-                "distance": 14532
+                "distance": 19043
             },
             {
                 "edge": "(1.3, 1.1.1)",
-                "distance": 14532
+                "distance": 19063
             },
             {
                 "edge": "(1.4, 1.1.1)",
-                "distance": 12904
+                "distance": 19118
+            },
+            {
+                "edge": "(1.1.1, 1.5)",
+                "distance": 17425
             },
             {
                 "edge": "(1.5, 1.1.1)",
-                "distance": 11191
+                "distance": 17425
+            },
+            {
+                "edge": "(1.1.1, 1.6)",
+                "distance": 12692
             },
             {
                 "edge": "(1.6, 1.1.1)",
-                "distance": 12331
+                "distance": 12692
             },
             {
                 "edge": "(1.1.1, 1.7)",
-                "distance": 10781
+                "distance": 16816
             },
             {
                 "edge": "(1.7, 1.1.1)",
-                "distance": 10781
+                "distance": 16816
             },
             {
                 "edge": "(1.1.1, 1.8)",
-                "distance": 11797
+                "distance": 10889
             },
             {
                 "edge": "(1.8, 1.1.1)",
-                "distance": 11797
+                "distance": 10889
+            },
+            {
+                "edge": "(1.1.1, 1.9)",
+                "distance": 18918
             },
             {
                 "edge": "(1.9, 1.1.1)",
-                "distance": 15685
+                "distance": 18918
+            },
+            {
+                "edge": "(1.1.1, 1.10)",
+                "distance": 13108
             },
             {
                 "edge": "(1.10, 1.1.1)",
-                "distance": 14215
+                "distance": 13108
+            },
+            {
+                "edge": "(1.1.1, 2.1)",
+                "distance": 14888
             },
             {
                 "edge": "(2.1, 1.1.1)",
-                "distance": 11379
+                "distance": 14888
             },
             {
                 "edge": "(1.1.1, 2.2)",
-                "distance": 16142
+                "distance": 14820
             },
             {
                 "edge": "(2.2, 1.1.1)",
-                "distance": 16142
+                "distance": 14820
             },
             {
                 "edge": "(2.3, 1.1.1)",
-                "distance": 12992
-            },
-            {
-                "edge": "(1.1.1, 2.4)",
-                "distance": 15488
+                "distance": 14289
             },
             {
                 "edge": "(2.4, 1.1.1)",
-                "distance": 15488
+                "distance": 16427
             },
             {
                 "edge": "(1.1.1, 2.5)",
-                "distance": 18154
+                "distance": 18943
             },
             {
                 "edge": "(2.5, 1.1.1)",
-                "distance": 18154
+                "distance": 18943
             },
             {
                 "edge": "(2.6, 1.1.1)",
-                "distance": 19267
+                "distance": 15167
             },
             {
                 "edge": "(2.7, 1.1.1)",
-                "distance": 12983
-            },
-            {
-                "edge": "(1.1.1, 2.8)",
-                "distance": 10545
+                "distance": 18616
             },
             {
                 "edge": "(2.8, 1.1.1)",
-                "distance": 10545
-            },
-            {
-                "edge": "(1.1.1, 2.9)",
-                "distance": 16859
+                "distance": 11563
             },
             {
                 "edge": "(2.9, 1.1.1)",
-                "distance": 16859
+                "distance": 19926
             },
             {
                 "edge": "(2.10, 1.1.1)",
-                "distance": 10370
+                "distance": 12070
             },
             {
                 "edge": "(1.1.2, 1.1)",
-                "distance": 15481
+                "distance": 13242
             },
             {
                 "edge": "(1.1, 1.1.2)",
-                "distance": 15481
-            },
-            {
-                "edge": "(1.1.2, 1.2)",
-                "distance": 17099
+                "distance": 13242
             },
             {
                 "edge": "(1.2, 1.1.2)",
-                "distance": 17099
-            },
-            {
-                "edge": "(1.1.2, 1.3)",
-                "distance": 17500
+                "distance": 13952
             },
             {
                 "edge": "(1.3, 1.1.2)",
-                "distance": 17500
+                "distance": 18998
             },
             {
                 "edge": "(1.4, 1.1.2)",
-                "distance": 12636
+                "distance": 16219
+            },
+            {
+                "edge": "(1.1.2, 1.5)",
+                "distance": 19050
             },
             {
                 "edge": "(1.5, 1.1.2)",
-                "distance": 15846
+                "distance": 19050
+            },
+            {
+                "edge": "(1.1.2, 1.6)",
+                "distance": 16890
             },
             {
                 "edge": "(1.6, 1.1.2)",
-                "distance": 17094
+                "distance": 16890
             },
             {
                 "edge": "(1.1.2, 1.7)",
-                "distance": 13419
+                "distance": 16734
             },
             {
                 "edge": "(1.7, 1.1.2)",
-                "distance": 13419
+                "distance": 16734
             },
             {
                 "edge": "(1.1.2, 1.8)",
-                "distance": 17399
+                "distance": 15720
             },
             {
                 "edge": "(1.8, 1.1.2)",
-                "distance": 17399
+                "distance": 15720
+            },
+            {
+                "edge": "(1.1.2, 1.9)",
+                "distance": 16017
             },
             {
                 "edge": "(1.9, 1.1.2)",
-                "distance": 17767
+                "distance": 16017
+            },
+            {
+                "edge": "(1.1.2, 1.10)",
+                "distance": 15408
             },
             {
                 "edge": "(1.10, 1.1.2)",
-                "distance": 17350
+                "distance": 15408
+            },
+            {
+                "edge": "(1.1.2, 2.1)",
+                "distance": 15288
             },
             {
                 "edge": "(2.1, 1.1.2)",
-                "distance": 14243
+                "distance": 15288
             },
             {
                 "edge": "(1.1.2, 2.2)",
-                "distance": 19942
+                "distance": 14679
             },
             {
                 "edge": "(2.2, 1.1.2)",
-                "distance": 19942
+                "distance": 14679
             },
             {
                 "edge": "(2.3, 1.1.2)",
-                "distance": 18688
-            },
-            {
-                "edge": "(1.1.2, 2.4)",
-                "distance": 13916
+                "distance": 11845
             },
             {
                 "edge": "(2.4, 1.1.2)",
-                "distance": 13916
+                "distance": 10240
             },
             {
                 "edge": "(1.1.2, 2.5)",
-                "distance": 16571
+                "distance": 17965
             },
             {
                 "edge": "(2.5, 1.1.2)",
-                "distance": 16571
+                "distance": 17965
             },
             {
                 "edge": "(2.6, 1.1.2)",
-                "distance": 13385
+                "distance": 15845
             },
             {
                 "edge": "(2.7, 1.1.2)",
-                "distance": 19217
-            },
-            {
-                "edge": "(1.1.2, 2.8)",
-                "distance": 10792
+                "distance": 18748
             },
             {
                 "edge": "(2.8, 1.1.2)",
-                "distance": 10792
-            },
-            {
-                "edge": "(1.1.2, 2.9)",
-                "distance": 11359
+                "distance": 12921
             },
             {
                 "edge": "(2.9, 1.1.2)",
-                "distance": 11359
+                "distance": 13289
             },
             {
                 "edge": "(2.10, 1.1.2)",
-                "distance": 10950
+                "distance": 13276
             },
             {
                 "edge": "(1.1.3, 1.1)",
-                "distance": 15593
+                "distance": 12407
             },
             {
                 "edge": "(1.1, 1.1.3)",
-                "distance": 15593
-            },
-            {
-                "edge": "(1.1.3, 1.2)",
-                "distance": 15012
+                "distance": 12407
             },
             {
                 "edge": "(1.2, 1.1.3)",
-                "distance": 15012
-            },
-            {
-                "edge": "(1.1.3, 1.3)",
-                "distance": 12757
+                "distance": 16556
             },
             {
                 "edge": "(1.3, 1.1.3)",
-                "distance": 12757
+                "distance": 11332
             },
             {
                 "edge": "(1.4, 1.1.3)",
-                "distance": 16897
+                "distance": 14362
+            },
+            {
+                "edge": "(1.1.3, 1.5)",
+                "distance": 17700
             },
             {
                 "edge": "(1.5, 1.1.3)",
-                "distance": 10562
+                "distance": 17700
+            },
+            {
+                "edge": "(1.1.3, 1.6)",
+                "distance": 18138
             },
             {
                 "edge": "(1.6, 1.1.3)",
-                "distance": 16737
+                "distance": 18138
             },
             {
                 "edge": "(1.1.3, 1.7)",
-                "distance": 16723
+                "distance": 17567
             },
             {
                 "edge": "(1.7, 1.1.3)",
-                "distance": 16723
+                "distance": 17567
             },
             {
                 "edge": "(1.1.3, 1.8)",
-                "distance": 18498
+                "distance": 10282
             },
             {
                 "edge": "(1.8, 1.1.3)",
-                "distance": 18498
+                "distance": 10282
+            },
+            {
+                "edge": "(1.1.3, 1.9)",
+                "distance": 18661
             },
             {
                 "edge": "(1.9, 1.1.3)",
-                "distance": 16870
+                "distance": 18661
+            },
+            {
+                "edge": "(1.1.3, 1.10)",
+                "distance": 17851
             },
             {
                 "edge": "(1.10, 1.1.3)",
-                "distance": 19656
+                "distance": 17851
+            },
+            {
+                "edge": "(1.1.3, 2.1)",
+                "distance": 13831
             },
             {
                 "edge": "(2.1, 1.1.3)",
-                "distance": 11797
+                "distance": 13831
             },
             {
                 "edge": "(1.1.3, 2.2)",
-                "distance": 15220
+                "distance": 11813
             },
             {
                 "edge": "(2.2, 1.1.3)",
-                "distance": 15220
+                "distance": 11813
             },
             {
                 "edge": "(2.3, 1.1.3)",
-                "distance": 14073
-            },
-            {
-                "edge": "(1.1.3, 2.4)",
-                "distance": 18317
+                "distance": 17704
             },
             {
                 "edge": "(2.4, 1.1.3)",
-                "distance": 18317
+                "distance": 18496
             },
             {
                 "edge": "(1.1.3, 2.5)",
-                "distance": 16853
+                "distance": 17547
             },
             {
                 "edge": "(2.5, 1.1.3)",
-                "distance": 16853
+                "distance": 17547
             },
             {
                 "edge": "(2.6, 1.1.3)",
-                "distance": 18953
+                "distance": 11638
             },
             {
                 "edge": "(2.7, 1.1.3)",
-                "distance": 16846
-            },
-            {
-                "edge": "(1.1.3, 2.8)",
-                "distance": 19029
+                "distance": 19001
             },
             {
                 "edge": "(2.8, 1.1.3)",
-                "distance": 19029
-            },
-            {
-                "edge": "(1.1.3, 2.9)",
-                "distance": 11574
+                "distance": 15008
             },
             {
                 "edge": "(2.9, 1.1.3)",
-                "distance": 11574
+                "distance": 13627
             },
             {
                 "edge": "(2.10, 1.1.3)",
-                "distance": 13258
+                "distance": 11309
             },
             {
                 "edge": "(1.1.4, 1.1)",
-                "distance": 17632
+                "distance": 13261
             },
             {
                 "edge": "(1.1, 1.1.4)",
-                "distance": 17632
-            },
-            {
-                "edge": "(1.1.4, 1.2)",
-                "distance": 11406
+                "distance": 13261
             },
             {
                 "edge": "(1.2, 1.1.4)",
-                "distance": 11406
-            },
-            {
-                "edge": "(1.1.4, 1.3)",
-                "distance": 13911
+                "distance": 15542
             },
             {
                 "edge": "(1.3, 1.1.4)",
-                "distance": 13911
+                "distance": 10149
             },
             {
                 "edge": "(1.4, 1.1.4)",
-                "distance": 13248
+                "distance": 15264
+            },
+            {
+                "edge": "(1.1.4, 1.5)",
+                "distance": 14459
             },
             {
                 "edge": "(1.5, 1.1.4)",
-                "distance": 13754
+                "distance": 14459
+            },
+            {
+                "edge": "(1.1.4, 1.6)",
+                "distance": 19860
             },
             {
                 "edge": "(1.6, 1.1.4)",
-                "distance": 11490
+                "distance": 19860
             },
             {
                 "edge": "(1.1.4, 1.7)",
-                "distance": 16910
+                "distance": 18226
             },
             {
                 "edge": "(1.7, 1.1.4)",
-                "distance": 16910
+                "distance": 18226
             },
             {
                 "edge": "(1.1.4, 1.8)",
-                "distance": 16074
+                "distance": 13787
             },
             {
                 "edge": "(1.8, 1.1.4)",
-                "distance": 16074
+                "distance": 13787
+            },
+            {
+                "edge": "(1.1.4, 1.9)",
+                "distance": 16587
             },
             {
                 "edge": "(1.9, 1.1.4)",
-                "distance": 14816
+                "distance": 16587
+            },
+            {
+                "edge": "(1.1.4, 1.10)",
+                "distance": 18373
             },
             {
                 "edge": "(1.10, 1.1.4)",
-                "distance": 11911
+                "distance": 18373
+            },
+            {
+                "edge": "(1.1.4, 2.1)",
+                "distance": 10025
             },
             {
                 "edge": "(2.1, 1.1.4)",
-                "distance": 13172
+                "distance": 10025
             },
             {
                 "edge": "(1.1.4, 2.2)",
-                "distance": 12396
+                "distance": 13166
             },
             {
                 "edge": "(2.2, 1.1.4)",
-                "distance": 12396
+                "distance": 13166
             },
             {
                 "edge": "(2.3, 1.1.4)",
-                "distance": 10320
-            },
-            {
-                "edge": "(1.1.4, 2.4)",
-                "distance": 15405
+                "distance": 10609
             },
             {
                 "edge": "(2.4, 1.1.4)",
-                "distance": 15405
+                "distance": 18739
             },
             {
                 "edge": "(1.1.4, 2.5)",
-                "distance": 18096
+                "distance": 18429
             },
             {
                 "edge": "(2.5, 1.1.4)",
-                "distance": 18096
+                "distance": 18429
             },
             {
                 "edge": "(2.6, 1.1.4)",
-                "distance": 19764
+                "distance": 12379
             },
             {
                 "edge": "(2.7, 1.1.4)",
-                "distance": 12974
-            },
-            {
-                "edge": "(1.1.4, 2.8)",
-                "distance": 18860
+                "distance": 18074
             },
             {
                 "edge": "(2.8, 1.1.4)",
-                "distance": 18860
-            },
-            {
-                "edge": "(1.1.4, 2.9)",
-                "distance": 10662
+                "distance": 14965
             },
             {
                 "edge": "(2.9, 1.1.4)",
-                "distance": 10662
+                "distance": 19992
             },
             {
                 "edge": "(2.10, 1.1.4)",
-                "distance": 17411
+                "distance": 11480
             },
             {
                 "edge": "(1.1.5, 1.1)",
-                "distance": 13620
+                "distance": 17310
             },
             {
                 "edge": "(1.1, 1.1.5)",
-                "distance": 13620
-            },
-            {
-                "edge": "(1.1.5, 1.2)",
-                "distance": 14673
+                "distance": 17310
             },
             {
                 "edge": "(1.2, 1.1.5)",
-                "distance": 14673
-            },
-            {
-                "edge": "(1.1.5, 1.3)",
-                "distance": 11844
+                "distance": 12358
             },
             {
                 "edge": "(1.3, 1.1.5)",
-                "distance": 11844
+                "distance": 12706
             },
             {
                 "edge": "(1.4, 1.1.5)",
-                "distance": 17528
+                "distance": 19684
+            },
+            {
+                "edge": "(1.1.5, 1.5)",
+                "distance": 18795
             },
             {
                 "edge": "(1.5, 1.1.5)",
-                "distance": 14747
+                "distance": 18795
+            },
+            {
+                "edge": "(1.1.5, 1.6)",
+                "distance": 18906
             },
             {
                 "edge": "(1.6, 1.1.5)",
-                "distance": 14380
+                "distance": 18906
             },
             {
                 "edge": "(1.1.5, 1.7)",
-                "distance": 14699
+                "distance": 19442
             },
             {
                 "edge": "(1.7, 1.1.5)",
-                "distance": 14699
+                "distance": 19442
             },
             {
                 "edge": "(1.1.5, 1.8)",
-                "distance": 11504
+                "distance": 16022
             },
             {
                 "edge": "(1.8, 1.1.5)",
-                "distance": 11504
+                "distance": 16022
+            },
+            {
+                "edge": "(1.1.5, 1.9)",
+                "distance": 16284
             },
             {
                 "edge": "(1.9, 1.1.5)",
-                "distance": 17906
+                "distance": 16284
+            },
+            {
+                "edge": "(1.1.5, 1.10)",
+                "distance": 10821
             },
             {
                 "edge": "(1.10, 1.1.5)",
-                "distance": 18243
+                "distance": 10821
+            },
+            {
+                "edge": "(1.1.5, 2.1)",
+                "distance": 12566
             },
             {
                 "edge": "(2.1, 1.1.5)",
-                "distance": 17659
+                "distance": 12566
             },
             {
                 "edge": "(1.1.5, 2.2)",
-                "distance": 13030
+                "distance": 18992
             },
             {
                 "edge": "(2.2, 1.1.5)",
-                "distance": 13030
+                "distance": 18992
             },
             {
                 "edge": "(2.3, 1.1.5)",
-                "distance": 18688
-            },
-            {
-                "edge": "(1.1.5, 2.4)",
-                "distance": 18132
-            },
-            {
-                "edge": "(2.4, 1.1.5)",
-                "distance": 18132
-            },
-            {
-                "edge": "(1.1.5, 2.5)",
-                "distance": 15477
-            },
-            {
-                "edge": "(2.5, 1.1.5)",
-                "distance": 15477
-            },
-            {
-                "edge": "(2.6, 1.1.5)",
-                "distance": 19888
-            },
-            {
-                "edge": "(2.7, 1.1.5)",
-                "distance": 17670
-            },
-            {
-                "edge": "(1.1.5, 2.8)",
-                "distance": 14986
-            },
-            {
-                "edge": "(2.8, 1.1.5)",
-                "distance": 14986
-            },
-            {
-                "edge": "(1.1.5, 2.9)",
-                "distance": 17269
-            },
-            {
-                "edge": "(2.9, 1.1.5)",
-                "distance": 17269
-            },
-            {
-                "edge": "(2.10, 1.1.5)",
-                "distance": 12812
-            },
-            {
-                "edge": "(1.1.6, 1.1)",
-                "distance": 16532
-            },
-            {
-                "edge": "(1.1, 1.1.6)",
-                "distance": 16532
-            },
-            {
-                "edge": "(1.1.6, 1.2)",
-                "distance": 16627
-            },
-            {
-                "edge": "(1.2, 1.1.6)",
-                "distance": 16627
-            },
-            {
-                "edge": "(1.1.6, 1.3)",
-                "distance": 18778
-            },
-            {
-                "edge": "(1.3, 1.1.6)",
-                "distance": 18778
-            },
-            {
-                "edge": "(1.4, 1.1.6)",
-                "distance": 12438
-            },
-            {
-                "edge": "(1.5, 1.1.6)",
-                "distance": 12579
-            },
-            {
-                "edge": "(1.6, 1.1.6)",
-                "distance": 15661
-            },
-            {
-                "edge": "(1.1.6, 1.7)",
-                "distance": 10683
-            },
-            {
-                "edge": "(1.7, 1.1.6)",
-                "distance": 10683
-            },
-            {
-                "edge": "(1.1.6, 1.8)",
-                "distance": 10166
-            },
-            {
-                "edge": "(1.8, 1.1.6)",
-                "distance": 10166
-            },
-            {
-                "edge": "(1.9, 1.1.6)",
-                "distance": 18050
-            },
-            {
-                "edge": "(1.10, 1.1.6)",
-                "distance": 13392
-            },
-            {
-                "edge": "(2.1, 1.1.6)",
-                "distance": 15444
-            },
-            {
-                "edge": "(1.1.6, 2.2)",
-                "distance": 17576
-            },
-            {
-                "edge": "(2.2, 1.1.6)",
-                "distance": 17576
-            },
-            {
-                "edge": "(2.3, 1.1.6)",
-                "distance": 10637
-            },
-            {
-                "edge": "(1.1.6, 2.4)",
-                "distance": 15856
-            },
-            {
-                "edge": "(2.4, 1.1.6)",
-                "distance": 15856
-            },
-            {
-                "edge": "(1.1.6, 2.5)",
-                "distance": 15198
-            },
-            {
-                "edge": "(2.5, 1.1.6)",
-                "distance": 15198
-            },
-            {
-                "edge": "(2.6, 1.1.6)",
-                "distance": 11131
-            },
-            {
-                "edge": "(2.7, 1.1.6)",
-                "distance": 16222
-            },
-            {
-                "edge": "(1.1.6, 2.8)",
-                "distance": 16409
-            },
-            {
-                "edge": "(2.8, 1.1.6)",
-                "distance": 16409
-            },
-            {
-                "edge": "(1.1.6, 2.9)",
-                "distance": 15414
-            },
-            {
-                "edge": "(2.9, 1.1.6)",
-                "distance": 15414
-            },
-            {
-                "edge": "(2.10, 1.1.6)",
-                "distance": 19337
-            },
-            {
-                "edge": "(1.1.7, 1.1)",
-                "distance": 12148
-            },
-            {
-                "edge": "(1.1, 1.1.7)",
-                "distance": 12148
-            },
-            {
-                "edge": "(1.1.7, 1.2)",
-                "distance": 16752
-            },
-            {
-                "edge": "(1.2, 1.1.7)",
-                "distance": 16752
-            },
-            {
-                "edge": "(1.1.7, 1.3)",
-                "distance": 18326
-            },
-            {
-                "edge": "(1.3, 1.1.7)",
-                "distance": 18326
-            },
-            {
-                "edge": "(1.4, 1.1.7)",
-                "distance": 13199
-            },
-            {
-                "edge": "(1.5, 1.1.7)",
-                "distance": 12501
-            },
-            {
-                "edge": "(1.6, 1.1.7)",
-                "distance": 11889
-            },
-            {
-                "edge": "(1.1.7, 1.7)",
-                "distance": 15899
-            },
-            {
-                "edge": "(1.7, 1.1.7)",
-                "distance": 15899
-            },
-            {
-                "edge": "(1.1.7, 1.8)",
-                "distance": 18531
-            },
-            {
-                "edge": "(1.8, 1.1.7)",
-                "distance": 18531
-            },
-            {
-                "edge": "(1.9, 1.1.7)",
-                "distance": 16180
-            },
-            {
-                "edge": "(1.10, 1.1.7)",
-                "distance": 12332
-            },
-            {
-                "edge": "(2.1, 1.1.7)",
-                "distance": 10096
-            },
-            {
-                "edge": "(1.1.7, 2.2)",
-                "distance": 13322
-            },
-            {
-                "edge": "(2.2, 1.1.7)",
-                "distance": 13322
-            },
-            {
-                "edge": "(2.3, 1.1.7)",
-                "distance": 10587
-            },
-            {
-                "edge": "(1.1.7, 2.4)",
-                "distance": 11182
-            },
-            {
-                "edge": "(2.4, 1.1.7)",
-                "distance": 11182
-            },
-            {
-                "edge": "(1.1.7, 2.5)",
-                "distance": 11403
-            },
-            {
-                "edge": "(2.5, 1.1.7)",
-                "distance": 11403
-            },
-            {
-                "edge": "(2.6, 1.1.7)",
-                "distance": 11677
-            },
-            {
-                "edge": "(2.7, 1.1.7)",
-                "distance": 18772
-            },
-            {
-                "edge": "(1.1.7, 2.8)",
-                "distance": 10861
-            },
-            {
-                "edge": "(2.8, 1.1.7)",
-                "distance": 10861
-            },
-            {
-                "edge": "(1.1.7, 2.9)",
-                "distance": 16185
-            },
-            {
-                "edge": "(2.9, 1.1.7)",
-                "distance": 16185
-            },
-            {
-                "edge": "(2.10, 1.1.7)",
-                "distance": 15847
-            },
-            {
-                "edge": "(1.1.8, 1.1)",
-                "distance": 13126
-            },
-            {
-                "edge": "(1.1, 1.1.8)",
-                "distance": 13126
-            },
-            {
-                "edge": "(1.1.8, 1.2)",
-                "distance": 17791
-            },
-            {
-                "edge": "(1.2, 1.1.8)",
-                "distance": 17791
-            },
-            {
-                "edge": "(1.1.8, 1.3)",
-                "distance": 16736
-            },
-            {
-                "edge": "(1.3, 1.1.8)",
-                "distance": 16736
-            },
-            {
-                "edge": "(1.4, 1.1.8)",
-                "distance": 15136
-            },
-            {
-                "edge": "(1.5, 1.1.8)",
-                "distance": 12670
-            },
-            {
-                "edge": "(1.6, 1.1.8)",
-                "distance": 15204
-            },
-            {
-                "edge": "(1.1.8, 1.7)",
-                "distance": 18493
-            },
-            {
-                "edge": "(1.7, 1.1.8)",
-                "distance": 18493
-            },
-            {
-                "edge": "(1.1.8, 1.8)",
-                "distance": 15798
-            },
-            {
-                "edge": "(1.8, 1.1.8)",
-                "distance": 15798
-            },
-            {
-                "edge": "(1.9, 1.1.8)",
-                "distance": 17086
-            },
-            {
-                "edge": "(1.10, 1.1.8)",
-                "distance": 19058
-            },
-            {
-                "edge": "(2.1, 1.1.8)",
-                "distance": 15877
-            },
-            {
-                "edge": "(1.1.8, 2.2)",
-                "distance": 11607
-            },
-            {
-                "edge": "(2.2, 1.1.8)",
-                "distance": 11607
-            },
-            {
-                "edge": "(2.3, 1.1.8)",
-                "distance": 17843
-            },
-            {
-                "edge": "(1.1.8, 2.4)",
-                "distance": 12522
-            },
-            {
-                "edge": "(2.4, 1.1.8)",
-                "distance": 12522
-            },
-            {
-                "edge": "(1.1.8, 2.5)",
-                "distance": 12957
-            },
-            {
-                "edge": "(2.5, 1.1.8)",
-                "distance": 12957
-            },
-            {
-                "edge": "(2.6, 1.1.8)",
-                "distance": 18977
-            },
-            {
-                "edge": "(2.7, 1.1.8)",
-                "distance": 12248
-            },
-            {
-                "edge": "(1.1.8, 2.8)",
-                "distance": 19177
-            },
-            {
-                "edge": "(2.8, 1.1.8)",
-                "distance": 19177
-            },
-            {
-                "edge": "(1.1.8, 2.9)",
-                "distance": 16863
-            },
-            {
-                "edge": "(2.9, 1.1.8)",
-                "distance": 16863
-            },
-            {
-                "edge": "(2.10, 1.1.8)",
-                "distance": 13929
-            },
-            {
-                "edge": "(1.1.9, 1.1)",
-                "distance": 11292
-            },
-            {
-                "edge": "(1.1, 1.1.9)",
-                "distance": 11292
-            },
-            {
-                "edge": "(1.1.9, 1.2)",
-                "distance": 10560
-            },
-            {
-                "edge": "(1.2, 1.1.9)",
-                "distance": 10560
-            },
-            {
-                "edge": "(1.1.9, 1.3)",
-                "distance": 16099
-            },
-            {
-                "edge": "(1.3, 1.1.9)",
-                "distance": 16099
-            },
-            {
-                "edge": "(1.4, 1.1.9)",
-                "distance": 13070
-            },
-            {
-                "edge": "(1.5, 1.1.9)",
-                "distance": 13635
-            },
-            {
-                "edge": "(1.6, 1.1.9)",
-                "distance": 17656
-            },
-            {
-                "edge": "(1.1.9, 1.7)",
-                "distance": 12017
-            },
-            {
-                "edge": "(1.7, 1.1.9)",
-                "distance": 12017
-            },
-            {
-                "edge": "(1.1.9, 1.8)",
-                "distance": 14845
-            },
-            {
-                "edge": "(1.8, 1.1.9)",
-                "distance": 14845
-            },
-            {
-                "edge": "(1.9, 1.1.9)",
-                "distance": 19558
-            },
-            {
-                "edge": "(1.10, 1.1.9)",
-                "distance": 17926
-            },
-            {
-                "edge": "(2.1, 1.1.9)",
-                "distance": 13711
-            },
-            {
-                "edge": "(1.1.9, 2.2)",
-                "distance": 14816
-            },
-            {
-                "edge": "(2.2, 1.1.9)",
-                "distance": 14816
-            },
-            {
-                "edge": "(2.3, 1.1.9)",
-                "distance": 11428
-            },
-            {
-                "edge": "(1.1.9, 2.4)",
-                "distance": 10362
-            },
-            {
-                "edge": "(2.4, 1.1.9)",
-                "distance": 10362
-            },
-            {
-                "edge": "(1.1.9, 2.5)",
-                "distance": 15876
-            },
-            {
-                "edge": "(2.5, 1.1.9)",
-                "distance": 15876
-            },
-            {
-                "edge": "(2.6, 1.1.9)",
-                "distance": 18163
-            },
-            {
-                "edge": "(2.7, 1.1.9)",
-                "distance": 11050
-            },
-            {
-                "edge": "(1.1.9, 2.8)",
-                "distance": 13533
-            },
-            {
-                "edge": "(2.8, 1.1.9)",
-                "distance": 13533
-            },
-            {
-                "edge": "(1.1.9, 2.9)",
-                "distance": 10579
-            },
-            {
-                "edge": "(2.9, 1.1.9)",
-                "distance": 10579
-            },
-            {
-                "edge": "(2.10, 1.1.9)",
-                "distance": 16132
-            },
-            {
-                "edge": "(1.1.10, 1.1)",
-                "distance": 12978
-            },
-            {
-                "edge": "(1.1, 1.1.10)",
-                "distance": 12978
-            },
-            {
-                "edge": "(1.1.10, 1.2)",
-                "distance": 12893
-            },
-            {
-                "edge": "(1.2, 1.1.10)",
-                "distance": 12893
-            },
-            {
-                "edge": "(1.1.10, 1.3)",
-                "distance": 19789
-            },
-            {
-                "edge": "(1.3, 1.1.10)",
-                "distance": 19789
-            },
-            {
-                "edge": "(1.4, 1.1.10)",
-                "distance": 14580
-            },
-            {
-                "edge": "(1.5, 1.1.10)",
-                "distance": 15697
-            },
-            {
-                "edge": "(1.6, 1.1.10)",
-                "distance": 14866
-            },
-            {
-                "edge": "(1.1.10, 1.7)",
-                "distance": 12953
-            },
-            {
-                "edge": "(1.7, 1.1.10)",
-                "distance": 12953
-            },
-            {
-                "edge": "(1.1.10, 1.8)",
-                "distance": 16088
-            },
-            {
-                "edge": "(1.8, 1.1.10)",
-                "distance": 16088
-            },
-            {
-                "edge": "(1.9, 1.1.10)",
-                "distance": 15415
-            },
-            {
-                "edge": "(1.10, 1.1.10)",
-                "distance": 17012
-            },
-            {
-                "edge": "(2.1, 1.1.10)",
-                "distance": 18544
-            },
-            {
-                "edge": "(1.1.10, 2.2)",
-                "distance": 15410
-            },
-            {
-                "edge": "(2.2, 1.1.10)",
-                "distance": 15410
-            },
-            {
-                "edge": "(2.3, 1.1.10)",
-                "distance": 16848
-            },
-            {
-                "edge": "(1.1.10, 2.4)",
-                "distance": 11848
-            },
-            {
-                "edge": "(2.4, 1.1.10)",
-                "distance": 11848
-            },
-            {
-                "edge": "(1.1.10, 2.5)",
-                "distance": 19106
-            },
-            {
-                "edge": "(2.5, 1.1.10)",
-                "distance": 19106
-            },
-            {
-                "edge": "(2.6, 1.1.10)",
-                "distance": 17366
-            },
-            {
-                "edge": "(2.7, 1.1.10)",
-                "distance": 10677
-            },
-            {
-                "edge": "(1.1.10, 2.8)",
-                "distance": 14645
-            },
-            {
-                "edge": "(2.8, 1.1.10)",
-                "distance": 14645
-            },
-            {
-                "edge": "(1.1.10, 2.9)",
-                "distance": 16197
-            },
-            {
-                "edge": "(2.9, 1.1.10)",
-                "distance": 16197
-            },
-            {
-                "edge": "(2.10, 1.1.10)",
-                "distance": 10830
-            },
-            {
-                "edge": "(1.1, 1.2.1)",
-                "distance": 18619
-            },
-            {
-                "edge": "(1.2, 1.2.1)",
-                "distance": 15741
-            },
-            {
-                "edge": "(1.3, 1.2.1)",
-                "distance": 15770
-            },
-            {
-                "edge": "(1.2.1, 1.4)",
-                "distance": 16712
-            },
-            {
-                "edge": "(1.4, 1.2.1)",
-                "distance": 16712
-            },
-            {
-                "edge": "(1.2.1, 1.5)",
-                "distance": 14761
-            },
-            {
-                "edge": "(1.5, 1.2.1)",
-                "distance": 14761
-            },
-            {
-                "edge": "(1.2.1, 1.6)",
-                "distance": 11620
-            },
-            {
-                "edge": "(1.6, 1.2.1)",
-                "distance": 11620
-            },
-            {
-                "edge": "(1.7, 1.2.1)",
-                "distance": 12633
-            },
-            {
-                "edge": "(1.8, 1.2.1)",
-                "distance": 15594
-            },
-            {
-                "edge": "(1.2.1, 1.9)",
-                "distance": 15151
-            },
-            {
-                "edge": "(1.9, 1.2.1)",
-                "distance": 15151
-            },
-            {
-                "edge": "(1.2.1, 1.10)",
-                "distance": 12077
-            },
-            {
-                "edge": "(1.10, 1.2.1)",
-                "distance": 12077
-            },
-            {
-                "edge": "(1.2.1, 2.1)",
-                "distance": 11155
-            },
-            {
-                "edge": "(2.1, 1.2.1)",
-                "distance": 11155
-            },
-            {
-                "edge": "(2.2, 1.2.1)",
-                "distance": 16059
-            },
-            {
-                "edge": "(1.2.1, 2.3)",
-                "distance": 10343
-            },
-            {
-                "edge": "(2.3, 1.2.1)",
-                "distance": 10343
-            },
-            {
-                "edge": "(2.4, 1.2.1)",
-                "distance": 17779
-            },
-            {
-                "edge": "(2.5, 1.2.1)",
-                "distance": 19004
-            },
-            {
-                "edge": "(1.2.1, 2.6)",
-                "distance": 15621
-            },
-            {
-                "edge": "(2.6, 1.2.1)",
-                "distance": 15621
-            },
-            {
-                "edge": "(1.2.1, 2.7)",
-                "distance": 16253
-            },
-            {
-                "edge": "(2.7, 1.2.1)",
-                "distance": 16253
-            },
-            {
-                "edge": "(2.8, 1.2.1)",
-                "distance": 11763
-            },
-            {
-                "edge": "(2.9, 1.2.1)",
-                "distance": 14201
-            },
-            {
-                "edge": "(1.2.1, 2.10)",
-                "distance": 12922
-            },
-            {
-                "edge": "(2.10, 1.2.1)",
-                "distance": 12922
-            },
-            {
-                "edge": "(1.1, 1.2.2)",
-                "distance": 12951
-            },
-            {
-                "edge": "(1.2, 1.2.2)",
-                "distance": 17280
-            },
-            {
-                "edge": "(1.3, 1.2.2)",
-                "distance": 17587
-            },
-            {
-                "edge": "(1.2.2, 1.4)",
-                "distance": 12216
-            },
-            {
-                "edge": "(1.4, 1.2.2)",
-                "distance": 12216
-            },
-            {
-                "edge": "(1.2.2, 1.5)",
-                "distance": 16323
-            },
-            {
-                "edge": "(1.5, 1.2.2)",
-                "distance": 16323
-            },
-            {
-                "edge": "(1.2.2, 1.6)",
-                "distance": 11619
-            },
-            {
-                "edge": "(1.6, 1.2.2)",
-                "distance": 11619
-            },
-            {
-                "edge": "(1.7, 1.2.2)",
-                "distance": 16940
-            },
-            {
-                "edge": "(1.8, 1.2.2)",
-                "distance": 14232
-            },
-            {
-                "edge": "(1.2.2, 1.9)",
-                "distance": 19241
-            },
-            {
-                "edge": "(1.9, 1.2.2)",
-                "distance": 19241
-            },
-            {
-                "edge": "(1.2.2, 1.10)",
-                "distance": 14737
-            },
-            {
-                "edge": "(1.10, 1.2.2)",
-                "distance": 14737
-            },
-            {
-                "edge": "(1.2.2, 2.1)",
-                "distance": 12925
-            },
-            {
-                "edge": "(2.1, 1.2.2)",
-                "distance": 12925
-            },
-            {
-                "edge": "(2.2, 1.2.2)",
-                "distance": 18646
-            },
-            {
-                "edge": "(1.2.2, 2.3)",
-                "distance": 10866
-            },
-            {
-                "edge": "(2.3, 1.2.2)",
-                "distance": 10866
-            },
-            {
-                "edge": "(2.4, 1.2.2)",
-                "distance": 15943
-            },
-            {
-                "edge": "(2.5, 1.2.2)",
-                "distance": 16812
-            },
-            {
-                "edge": "(1.2.2, 2.6)",
-                "distance": 17234
-            },
-            {
-                "edge": "(2.6, 1.2.2)",
-                "distance": 17234
-            },
-            {
-                "edge": "(1.2.2, 2.7)",
-                "distance": 10295
-            },
-            {
-                "edge": "(2.7, 1.2.2)",
-                "distance": 10295
-            },
-            {
-                "edge": "(2.8, 1.2.2)",
-                "distance": 18570
-            },
-            {
-                "edge": "(2.9, 1.2.2)",
-                "distance": 10235
-            },
-            {
-                "edge": "(1.2.2, 2.10)",
-                "distance": 11780
-            },
-            {
-                "edge": "(2.10, 1.2.2)",
-                "distance": 11780
-            },
-            {
-                "edge": "(1.1, 1.2.3)",
-                "distance": 18355
-            },
-            {
-                "edge": "(1.2, 1.2.3)",
-                "distance": 13105
-            },
-            {
-                "edge": "(1.3, 1.2.3)",
-                "distance": 19598
-            },
-            {
-                "edge": "(1.2.3, 1.4)",
-                "distance": 17554
-            },
-            {
-                "edge": "(1.4, 1.2.3)",
-                "distance": 17554
-            },
-            {
-                "edge": "(1.2.3, 1.5)",
-                "distance": 15818
-            },
-            {
-                "edge": "(1.5, 1.2.3)",
-                "distance": 15818
-            },
-            {
-                "edge": "(1.2.3, 1.6)",
-                "distance": 18429
-            },
-            {
-                "edge": "(1.6, 1.2.3)",
-                "distance": 18429
-            },
-            {
-                "edge": "(1.7, 1.2.3)",
-                "distance": 18821
-            },
-            {
-                "edge": "(1.8, 1.2.3)",
-                "distance": 18092
-            },
-            {
-                "edge": "(1.2.3, 1.9)",
-                "distance": 19987
-            },
-            {
-                "edge": "(1.9, 1.2.3)",
-                "distance": 19987
-            },
-            {
-                "edge": "(1.2.3, 1.10)",
-                "distance": 12621
-            },
-            {
-                "edge": "(1.10, 1.2.3)",
-                "distance": 12621
-            },
-            {
-                "edge": "(1.2.3, 2.1)",
-                "distance": 14850
-            },
-            {
-                "edge": "(2.1, 1.2.3)",
-                "distance": 14850
-            },
-            {
-                "edge": "(2.2, 1.2.3)",
-                "distance": 11382
-            },
-            {
-                "edge": "(1.2.3, 2.3)",
-                "distance": 16551
-            },
-            {
-                "edge": "(2.3, 1.2.3)",
-                "distance": 16551
-            },
-            {
-                "edge": "(2.4, 1.2.3)",
-                "distance": 10260
-            },
-            {
-                "edge": "(2.5, 1.2.3)",
-                "distance": 15874
-            },
-            {
-                "edge": "(1.2.3, 2.6)",
-                "distance": 19081
-            },
-            {
-                "edge": "(2.6, 1.2.3)",
-                "distance": 19081
-            },
-            {
-                "edge": "(1.2.3, 2.7)",
-                "distance": 19592
-            },
-            {
-                "edge": "(2.7, 1.2.3)",
-                "distance": 19592
-            },
-            {
-                "edge": "(2.8, 1.2.3)",
-                "distance": 10716
-            },
-            {
-                "edge": "(2.9, 1.2.3)",
-                "distance": 17751
-            },
-            {
-                "edge": "(1.2.3, 2.10)",
-                "distance": 18297
-            },
-            {
-                "edge": "(2.10, 1.2.3)",
-                "distance": 18297
-            },
-            {
-                "edge": "(1.1, 1.2.4)",
-                "distance": 10616
-            },
-            {
-                "edge": "(1.2, 1.2.4)",
-                "distance": 11769
-            },
-            {
-                "edge": "(1.3, 1.2.4)",
-                "distance": 17623
-            },
-            {
-                "edge": "(1.2.4, 1.4)",
-                "distance": 12594
-            },
-            {
-                "edge": "(1.4, 1.2.4)",
-                "distance": 12594
-            },
-            {
-                "edge": "(1.2.4, 1.5)",
-                "distance": 17685
-            },
-            {
-                "edge": "(1.5, 1.2.4)",
-                "distance": 17685
-            },
-            {
-                "edge": "(1.2.4, 1.6)",
-                "distance": 11452
-            },
-            {
-                "edge": "(1.6, 1.2.4)",
-                "distance": 11452
-            },
-            {
-                "edge": "(1.7, 1.2.4)",
-                "distance": 18581
-            },
-            {
-                "edge": "(1.8, 1.2.4)",
-                "distance": 17112
-            },
-            {
-                "edge": "(1.2.4, 1.9)",
-                "distance": 15106
-            },
-            {
-                "edge": "(1.9, 1.2.4)",
-                "distance": 15106
-            },
-            {
-                "edge": "(1.2.4, 1.10)",
-                "distance": 18969
-            },
-            {
-                "edge": "(1.10, 1.2.4)",
-                "distance": 18969
-            },
-            {
-                "edge": "(1.2.4, 2.1)",
-                "distance": 14518
-            },
-            {
-                "edge": "(2.1, 1.2.4)",
-                "distance": 14518
-            },
-            {
-                "edge": "(2.2, 1.2.4)",
-                "distance": 17573
-            },
-            {
-                "edge": "(1.2.4, 2.3)",
-                "distance": 15829
-            },
-            {
-                "edge": "(2.3, 1.2.4)",
-                "distance": 15829
-            },
-            {
-                "edge": "(2.4, 1.2.4)",
-                "distance": 17396
-            },
-            {
-                "edge": "(2.5, 1.2.4)",
-                "distance": 18140
-            },
-            {
-                "edge": "(1.2.4, 2.6)",
-                "distance": 17044
-            },
-            {
-                "edge": "(2.6, 1.2.4)",
-                "distance": 17044
-            },
-            {
-                "edge": "(1.2.4, 2.7)",
-                "distance": 15785
-            },
-            {
-                "edge": "(2.7, 1.2.4)",
-                "distance": 15785
-            },
-            {
-                "edge": "(2.8, 1.2.4)",
-                "distance": 18201
-            },
-            {
-                "edge": "(2.9, 1.2.4)",
-                "distance": 13314
-            },
-            {
-                "edge": "(1.2.4, 2.10)",
-                "distance": 18381
-            },
-            {
-                "edge": "(2.10, 1.2.4)",
-                "distance": 18381
-            },
-            {
-                "edge": "(1.1, 1.2.5)",
-                "distance": 18778
-            },
-            {
-                "edge": "(1.2, 1.2.5)",
-                "distance": 16574
-            },
-            {
-                "edge": "(1.3, 1.2.5)",
-                "distance": 14982
-            },
-            {
-                "edge": "(1.2.5, 1.4)",
-                "distance": 13182
-            },
-            {
-                "edge": "(1.4, 1.2.5)",
-                "distance": 13182
-            },
-            {
-                "edge": "(1.2.5, 1.5)",
-                "distance": 12505
-            },
-            {
-                "edge": "(1.5, 1.2.5)",
-                "distance": 12505
-            },
-            {
-                "edge": "(1.2.5, 1.6)",
-                "distance": 13324
-            },
-            {
-                "edge": "(1.6, 1.2.5)",
-                "distance": 13324
-            },
-            {
-                "edge": "(1.7, 1.2.5)",
-                "distance": 19934
-            },
-            {
-                "edge": "(1.8, 1.2.5)",
-                "distance": 10607
-            },
-            {
-                "edge": "(1.2.5, 1.9)",
-                "distance": 17027
-            },
-            {
-                "edge": "(1.9, 1.2.5)",
-                "distance": 17027
-            },
-            {
-                "edge": "(1.2.5, 1.10)",
-                "distance": 11982
-            },
-            {
-                "edge": "(1.10, 1.2.5)",
-                "distance": 11982
-            },
-            {
-                "edge": "(1.2.5, 2.1)",
-                "distance": 16329
-            },
-            {
-                "edge": "(2.1, 1.2.5)",
-                "distance": 16329
-            },
-            {
-                "edge": "(2.2, 1.2.5)",
-                "distance": 17673
-            },
-            {
-                "edge": "(1.2.5, 2.3)",
-                "distance": 10492
-            },
-            {
-                "edge": "(2.3, 1.2.5)",
-                "distance": 10492
-            },
-            {
-                "edge": "(2.4, 1.2.5)",
-                "distance": 12601
-            },
-            {
-                "edge": "(2.5, 1.2.5)",
-                "distance": 12034
-            },
-            {
-                "edge": "(1.2.5, 2.6)",
-                "distance": 14107
-            },
-            {
-                "edge": "(2.6, 1.2.5)",
-                "distance": 14107
-            },
-            {
-                "edge": "(1.2.5, 2.7)",
-                "distance": 12001
-            },
-            {
-                "edge": "(2.7, 1.2.5)",
-                "distance": 12001
-            },
-            {
-                "edge": "(2.8, 1.2.5)",
-                "distance": 17433
-            },
-            {
-                "edge": "(2.9, 1.2.5)",
-                "distance": 10999
-            },
-            {
-                "edge": "(1.2.5, 2.10)",
-                "distance": 17388
-            },
-            {
-                "edge": "(2.10, 1.2.5)",
-                "distance": 17388
-            },
-            {
-                "edge": "(1.1, 1.2.6)",
-                "distance": 13265
-            },
-            {
-                "edge": "(1.2, 1.2.6)",
-                "distance": 12497
-            },
-            {
-                "edge": "(1.3, 1.2.6)",
-                "distance": 10013
-            },
-            {
-                "edge": "(1.2.6, 1.4)",
-                "distance": 13230
-            },
-            {
-                "edge": "(1.4, 1.2.6)",
-                "distance": 13230
-            },
-            {
-                "edge": "(1.2.6, 1.5)",
-                "distance": 11227
-            },
-            {
-                "edge": "(1.5, 1.2.6)",
-                "distance": 11227
-            },
-            {
-                "edge": "(1.2.6, 1.6)",
-                "distance": 15649
-            },
-            {
-                "edge": "(1.6, 1.2.6)",
-                "distance": 15649
-            },
-            {
-                "edge": "(1.7, 1.2.6)",
-                "distance": 19016
-            },
-            {
-                "edge": "(1.8, 1.2.6)",
-                "distance": 14085
-            },
-            {
-                "edge": "(1.2.6, 1.9)",
-                "distance": 16096
-            },
-            {
-                "edge": "(1.9, 1.2.6)",
-                "distance": 16096
-            },
-            {
-                "edge": "(1.2.6, 1.10)",
-                "distance": 17591
-            },
-            {
-                "edge": "(1.10, 1.2.6)",
-                "distance": 17591
-            },
-            {
-                "edge": "(1.2.6, 2.1)",
-                "distance": 16100
-            },
-            {
-                "edge": "(2.1, 1.2.6)",
-                "distance": 16100
-            },
-            {
-                "edge": "(2.2, 1.2.6)",
-                "distance": 15908
-            },
-            {
-                "edge": "(1.2.6, 2.3)",
-                "distance": 15941
-            },
-            {
-                "edge": "(2.3, 1.2.6)",
-                "distance": 15941
-            },
-            {
-                "edge": "(2.4, 1.2.6)",
-                "distance": 11764
-            },
-            {
-                "edge": "(2.5, 1.2.6)",
-                "distance": 13198
-            },
-            {
-                "edge": "(1.2.6, 2.6)",
-                "distance": 17050
-            },
-            {
-                "edge": "(2.6, 1.2.6)",
-                "distance": 17050
-            },
-            {
-                "edge": "(1.2.6, 2.7)",
-                "distance": 14103
-            },
-            {
-                "edge": "(2.7, 1.2.6)",
-                "distance": 14103
-            },
-            {
-                "edge": "(2.8, 1.2.6)",
-                "distance": 11374
-            },
-            {
-                "edge": "(2.9, 1.2.6)",
-                "distance": 17076
-            },
-            {
-                "edge": "(1.2.6, 2.10)",
-                "distance": 12855
-            },
-            {
-                "edge": "(2.10, 1.2.6)",
-                "distance": 12855
-            },
-            {
-                "edge": "(1.1, 1.2.7)",
-                "distance": 12100
-            },
-            {
-                "edge": "(1.2, 1.2.7)",
-                "distance": 12259
-            },
-            {
-                "edge": "(1.3, 1.2.7)",
-                "distance": 13389
-            },
-            {
-                "edge": "(1.2.7, 1.4)",
-                "distance": 15292
-            },
-            {
-                "edge": "(1.4, 1.2.7)",
-                "distance": 15292
-            },
-            {
-                "edge": "(1.2.7, 1.5)",
-                "distance": 12607
-            },
-            {
-                "edge": "(1.5, 1.2.7)",
-                "distance": 12607
-            },
-            {
-                "edge": "(1.2.7, 1.6)",
-                "distance": 15813
-            },
-            {
-                "edge": "(1.6, 1.2.7)",
-                "distance": 15813
-            },
-            {
-                "edge": "(1.7, 1.2.7)",
-                "distance": 16782
-            },
-            {
-                "edge": "(1.8, 1.2.7)",
-                "distance": 18504
-            },
-            {
-                "edge": "(1.2.7, 1.9)",
-                "distance": 17748
-            },
-            {
-                "edge": "(1.9, 1.2.7)",
-                "distance": 17748
-            },
-            {
-                "edge": "(1.2.7, 1.10)",
-                "distance": 15615
-            },
-            {
-                "edge": "(1.10, 1.2.7)",
-                "distance": 15615
-            },
-            {
-                "edge": "(1.2.7, 2.1)",
-                "distance": 16072
-            },
-            {
-                "edge": "(2.1, 1.2.7)",
-                "distance": 16072
-            },
-            {
-                "edge": "(2.2, 1.2.7)",
-                "distance": 17402
-            },
-            {
-                "edge": "(1.2.7, 2.3)",
-                "distance": 12733
-            },
-            {
-                "edge": "(2.3, 1.2.7)",
-                "distance": 12733
-            },
-            {
-                "edge": "(2.4, 1.2.7)",
-                "distance": 19639
-            },
-            {
-                "edge": "(2.5, 1.2.7)",
-                "distance": 11928
-            },
-            {
-                "edge": "(1.2.7, 2.6)",
-                "distance": 16977
-            },
-            {
-                "edge": "(2.6, 1.2.7)",
-                "distance": 16977
-            },
-            {
-                "edge": "(1.2.7, 2.7)",
-                "distance": 11100
-            },
-            {
-                "edge": "(2.7, 1.2.7)",
-                "distance": 11100
-            },
-            {
-                "edge": "(2.8, 1.2.7)",
-                "distance": 19261
-            },
-            {
-                "edge": "(2.9, 1.2.7)",
-                "distance": 13576
-            },
-            {
-                "edge": "(1.2.7, 2.10)",
-                "distance": 18745
-            },
-            {
-                "edge": "(2.10, 1.2.7)",
-                "distance": 18745
-            },
-            {
-                "edge": "(1.1, 1.2.8)",
-                "distance": 14188
-            },
-            {
-                "edge": "(1.2, 1.2.8)",
-                "distance": 10132
-            },
-            {
-                "edge": "(1.3, 1.2.8)",
-                "distance": 16795
-            },
-            {
-                "edge": "(1.2.8, 1.4)",
-                "distance": 16377
-            },
-            {
-                "edge": "(1.4, 1.2.8)",
-                "distance": 16377
-            },
-            {
-                "edge": "(1.2.8, 1.5)",
-                "distance": 14911
-            },
-            {
-                "edge": "(1.5, 1.2.8)",
-                "distance": 14911
-            },
-            {
-                "edge": "(1.2.8, 1.6)",
-                "distance": 13860
-            },
-            {
-                "edge": "(1.6, 1.2.8)",
-                "distance": 13860
-            },
-            {
-                "edge": "(1.7, 1.2.8)",
-                "distance": 10095
-            },
-            {
-                "edge": "(1.8, 1.2.8)",
-                "distance": 12287
-            },
-            {
-                "edge": "(1.2.8, 1.9)",
-                "distance": 15067
-            },
-            {
-                "edge": "(1.9, 1.2.8)",
-                "distance": 15067
-            },
-            {
-                "edge": "(1.2.8, 1.10)",
-                "distance": 10213
-            },
-            {
-                "edge": "(1.10, 1.2.8)",
-                "distance": 10213
-            },
-            {
-                "edge": "(1.2.8, 2.1)",
-                "distance": 14968
-            },
-            {
-                "edge": "(2.1, 1.2.8)",
-                "distance": 14968
-            },
-            {
-                "edge": "(2.2, 1.2.8)",
-                "distance": 19739
-            },
-            {
-                "edge": "(1.2.8, 2.3)",
-                "distance": 14209
-            },
-            {
-                "edge": "(2.3, 1.2.8)",
-                "distance": 14209
-            },
-            {
-                "edge": "(2.4, 1.2.8)",
-                "distance": 19179
-            },
-            {
-                "edge": "(2.5, 1.2.8)",
-                "distance": 18582
-            },
-            {
-                "edge": "(1.2.8, 2.6)",
-                "distance": 16970
-            },
-            {
-                "edge": "(2.6, 1.2.8)",
-                "distance": 16970
-            },
-            {
-                "edge": "(1.2.8, 2.7)",
-                "distance": 18391
-            },
-            {
-                "edge": "(2.7, 1.2.8)",
-                "distance": 18391
-            },
-            {
-                "edge": "(2.8, 1.2.8)",
-                "distance": 10975
-            },
-            {
-                "edge": "(2.9, 1.2.8)",
-                "distance": 15636
-            },
-            {
-                "edge": "(1.2.8, 2.10)",
-                "distance": 14533
-            },
-            {
-                "edge": "(2.10, 1.2.8)",
-                "distance": 14533
-            },
-            {
-                "edge": "(1.1, 1.2.9)",
-                "distance": 18854
-            },
-            {
-                "edge": "(1.2, 1.2.9)",
-                "distance": 18973
-            },
-            {
-                "edge": "(1.3, 1.2.9)",
-                "distance": 14590
-            },
-            {
-                "edge": "(1.2.9, 1.4)",
-                "distance": 11067
-            },
-            {
-                "edge": "(1.4, 1.2.9)",
-                "distance": 11067
-            },
-            {
-                "edge": "(1.2.9, 1.5)",
-                "distance": 12259
-            },
-            {
-                "edge": "(1.5, 1.2.9)",
-                "distance": 12259
-            },
-            {
-                "edge": "(1.2.9, 1.6)",
-                "distance": 13601
-            },
-            {
-                "edge": "(1.6, 1.2.9)",
-                "distance": 13601
-            },
-            {
-                "edge": "(1.7, 1.2.9)",
                 "distance": 10779
             },
             {
-                "edge": "(1.8, 1.2.9)",
-                "distance": 15176
+                "edge": "(2.4, 1.1.5)",
+                "distance": 18325
             },
             {
-                "edge": "(1.2.9, 1.9)",
-                "distance": 11053
+                "edge": "(1.1.5, 2.5)",
+                "distance": 12606
+            },
+            {
+                "edge": "(2.5, 1.1.5)",
+                "distance": 12606
+            },
+            {
+                "edge": "(2.6, 1.1.5)",
+                "distance": 15415
+            },
+            {
+                "edge": "(2.7, 1.1.5)",
+                "distance": 14612
+            },
+            {
+                "edge": "(2.8, 1.1.5)",
+                "distance": 10152
+            },
+            {
+                "edge": "(2.9, 1.1.5)",
+                "distance": 19560
+            },
+            {
+                "edge": "(2.10, 1.1.5)",
+                "distance": 10779
+            },
+            {
+                "edge": "(1.1.6, 1.1)",
+                "distance": 16968
+            },
+            {
+                "edge": "(1.1, 1.1.6)",
+                "distance": 16968
+            },
+            {
+                "edge": "(1.2, 1.1.6)",
+                "distance": 18900
+            },
+            {
+                "edge": "(1.3, 1.1.6)",
+                "distance": 17992
+            },
+            {
+                "edge": "(1.4, 1.1.6)",
+                "distance": 14487
+            },
+            {
+                "edge": "(1.1.6, 1.5)",
+                "distance": 15496
+            },
+            {
+                "edge": "(1.5, 1.1.6)",
+                "distance": 15496
+            },
+            {
+                "edge": "(1.1.6, 1.6)",
+                "distance": 14465
+            },
+            {
+                "edge": "(1.6, 1.1.6)",
+                "distance": 14465
+            },
+            {
+                "edge": "(1.1.6, 1.7)",
+                "distance": 14302
+            },
+            {
+                "edge": "(1.7, 1.1.6)",
+                "distance": 14302
+            },
+            {
+                "edge": "(1.1.6, 1.8)",
+                "distance": 13007
+            },
+            {
+                "edge": "(1.8, 1.1.6)",
+                "distance": 13007
+            },
+            {
+                "edge": "(1.1.6, 1.9)",
+                "distance": 10543
+            },
+            {
+                "edge": "(1.9, 1.1.6)",
+                "distance": 10543
+            },
+            {
+                "edge": "(1.1.6, 1.10)",
+                "distance": 14055
+            },
+            {
+                "edge": "(1.10, 1.1.6)",
+                "distance": 14055
+            },
+            {
+                "edge": "(1.1.6, 2.1)",
+                "distance": 14550
+            },
+            {
+                "edge": "(2.1, 1.1.6)",
+                "distance": 14550
+            },
+            {
+                "edge": "(1.1.6, 2.2)",
+                "distance": 14690
+            },
+            {
+                "edge": "(2.2, 1.1.6)",
+                "distance": 14690
+            },
+            {
+                "edge": "(2.3, 1.1.6)",
+                "distance": 18461
+            },
+            {
+                "edge": "(2.4, 1.1.6)",
+                "distance": 11371
+            },
+            {
+                "edge": "(1.1.6, 2.5)",
+                "distance": 13429
+            },
+            {
+                "edge": "(2.5, 1.1.6)",
+                "distance": 13429
+            },
+            {
+                "edge": "(2.6, 1.1.6)",
+                "distance": 12697
+            },
+            {
+                "edge": "(2.7, 1.1.6)",
+                "distance": 10215
+            },
+            {
+                "edge": "(2.8, 1.1.6)",
+                "distance": 18280
+            },
+            {
+                "edge": "(2.9, 1.1.6)",
+                "distance": 14166
+            },
+            {
+                "edge": "(2.10, 1.1.6)",
+                "distance": 13304
+            },
+            {
+                "edge": "(1.1.7, 1.1)",
+                "distance": 12969
+            },
+            {
+                "edge": "(1.1, 1.1.7)",
+                "distance": 12969
+            },
+            {
+                "edge": "(1.2, 1.1.7)",
+                "distance": 12113
+            },
+            {
+                "edge": "(1.3, 1.1.7)",
+                "distance": 19170
+            },
+            {
+                "edge": "(1.4, 1.1.7)",
+                "distance": 16294
+            },
+            {
+                "edge": "(1.1.7, 1.5)",
+                "distance": 13865
+            },
+            {
+                "edge": "(1.5, 1.1.7)",
+                "distance": 13865
+            },
+            {
+                "edge": "(1.1.7, 1.6)",
+                "distance": 11661
+            },
+            {
+                "edge": "(1.6, 1.1.7)",
+                "distance": 11661
+            },
+            {
+                "edge": "(1.1.7, 1.7)",
+                "distance": 15947
+            },
+            {
+                "edge": "(1.7, 1.1.7)",
+                "distance": 15947
+            },
+            {
+                "edge": "(1.1.7, 1.8)",
+                "distance": 12798
+            },
+            {
+                "edge": "(1.8, 1.1.7)",
+                "distance": 12798
+            },
+            {
+                "edge": "(1.1.7, 1.9)",
+                "distance": 17026
+            },
+            {
+                "edge": "(1.9, 1.1.7)",
+                "distance": 17026
+            },
+            {
+                "edge": "(1.1.7, 1.10)",
+                "distance": 17018
+            },
+            {
+                "edge": "(1.10, 1.1.7)",
+                "distance": 17018
+            },
+            {
+                "edge": "(1.1.7, 2.1)",
+                "distance": 15056
+            },
+            {
+                "edge": "(2.1, 1.1.7)",
+                "distance": 15056
+            },
+            {
+                "edge": "(1.1.7, 2.2)",
+                "distance": 10657
+            },
+            {
+                "edge": "(2.2, 1.1.7)",
+                "distance": 10657
+            },
+            {
+                "edge": "(2.3, 1.1.7)",
+                "distance": 17595
+            },
+            {
+                "edge": "(2.4, 1.1.7)",
+                "distance": 13444
+            },
+            {
+                "edge": "(1.1.7, 2.5)",
+                "distance": 16827
+            },
+            {
+                "edge": "(2.5, 1.1.7)",
+                "distance": 16827
+            },
+            {
+                "edge": "(2.6, 1.1.7)",
+                "distance": 17736
+            },
+            {
+                "edge": "(2.7, 1.1.7)",
+                "distance": 18384
+            },
+            {
+                "edge": "(2.8, 1.1.7)",
+                "distance": 11166
+            },
+            {
+                "edge": "(2.9, 1.1.7)",
+                "distance": 10659
+            },
+            {
+                "edge": "(2.10, 1.1.7)",
+                "distance": 18633
+            },
+            {
+                "edge": "(1.1.8, 1.1)",
+                "distance": 18254
+            },
+            {
+                "edge": "(1.1, 1.1.8)",
+                "distance": 18254
+            },
+            {
+                "edge": "(1.2, 1.1.8)",
+                "distance": 11985
+            },
+            {
+                "edge": "(1.3, 1.1.8)",
+                "distance": 11393
+            },
+            {
+                "edge": "(1.4, 1.1.8)",
+                "distance": 16770
+            },
+            {
+                "edge": "(1.1.8, 1.5)",
+                "distance": 19965
+            },
+            {
+                "edge": "(1.5, 1.1.8)",
+                "distance": 19965
+            },
+            {
+                "edge": "(1.1.8, 1.6)",
+                "distance": 15279
+            },
+            {
+                "edge": "(1.6, 1.1.8)",
+                "distance": 15279
+            },
+            {
+                "edge": "(1.1.8, 1.7)",
+                "distance": 13865
+            },
+            {
+                "edge": "(1.7, 1.1.8)",
+                "distance": 13865
+            },
+            {
+                "edge": "(1.1.8, 1.8)",
+                "distance": 16910
+            },
+            {
+                "edge": "(1.8, 1.1.8)",
+                "distance": 16910
+            },
+            {
+                "edge": "(1.1.8, 1.9)",
+                "distance": 17955
+            },
+            {
+                "edge": "(1.9, 1.1.8)",
+                "distance": 17955
+            },
+            {
+                "edge": "(1.1.8, 1.10)",
+                "distance": 16598
+            },
+            {
+                "edge": "(1.10, 1.1.8)",
+                "distance": 16598
+            },
+            {
+                "edge": "(1.1.8, 2.1)",
+                "distance": 12103
+            },
+            {
+                "edge": "(2.1, 1.1.8)",
+                "distance": 12103
+            },
+            {
+                "edge": "(1.1.8, 2.2)",
+                "distance": 13302
+            },
+            {
+                "edge": "(2.2, 1.1.8)",
+                "distance": 13302
+            },
+            {
+                "edge": "(2.3, 1.1.8)",
+                "distance": 19586
+            },
+            {
+                "edge": "(2.4, 1.1.8)",
+                "distance": 17814
+            },
+            {
+                "edge": "(1.1.8, 2.5)",
+                "distance": 19169
+            },
+            {
+                "edge": "(2.5, 1.1.8)",
+                "distance": 19169
+            },
+            {
+                "edge": "(2.6, 1.1.8)",
+                "distance": 13512
+            },
+            {
+                "edge": "(2.7, 1.1.8)",
+                "distance": 14330
+            },
+            {
+                "edge": "(2.8, 1.1.8)",
+                "distance": 10903
+            },
+            {
+                "edge": "(2.9, 1.1.8)",
+                "distance": 15941
+            },
+            {
+                "edge": "(2.10, 1.1.8)",
+                "distance": 10575
+            },
+            {
+                "edge": "(1.1.9, 1.1)",
+                "distance": 16393
+            },
+            {
+                "edge": "(1.1, 1.1.9)",
+                "distance": 16393
+            },
+            {
+                "edge": "(1.2, 1.1.9)",
+                "distance": 18282
+            },
+            {
+                "edge": "(1.3, 1.1.9)",
+                "distance": 16207
+            },
+            {
+                "edge": "(1.4, 1.1.9)",
+                "distance": 15404
+            },
+            {
+                "edge": "(1.1.9, 1.5)",
+                "distance": 13809
+            },
+            {
+                "edge": "(1.5, 1.1.9)",
+                "distance": 13809
+            },
+            {
+                "edge": "(1.1.9, 1.6)",
+                "distance": 14012
+            },
+            {
+                "edge": "(1.6, 1.1.9)",
+                "distance": 14012
+            },
+            {
+                "edge": "(1.1.9, 1.7)",
+                "distance": 16551
+            },
+            {
+                "edge": "(1.7, 1.1.9)",
+                "distance": 16551
+            },
+            {
+                "edge": "(1.1.9, 1.8)",
+                "distance": 11570
+            },
+            {
+                "edge": "(1.8, 1.1.9)",
+                "distance": 11570
+            },
+            {
+                "edge": "(1.1.9, 1.9)",
+                "distance": 18047
+            },
+            {
+                "edge": "(1.9, 1.1.9)",
+                "distance": 18047
+            },
+            {
+                "edge": "(1.1.9, 1.10)",
+                "distance": 10863
+            },
+            {
+                "edge": "(1.10, 1.1.9)",
+                "distance": 10863
+            },
+            {
+                "edge": "(1.1.9, 2.1)",
+                "distance": 13800
+            },
+            {
+                "edge": "(2.1, 1.1.9)",
+                "distance": 13800
+            },
+            {
+                "edge": "(1.1.9, 2.2)",
+                "distance": 11963
+            },
+            {
+                "edge": "(2.2, 1.1.9)",
+                "distance": 11963
+            },
+            {
+                "edge": "(2.3, 1.1.9)",
+                "distance": 10856
+            },
+            {
+                "edge": "(2.4, 1.1.9)",
+                "distance": 18244
+            },
+            {
+                "edge": "(1.1.9, 2.5)",
+                "distance": 12040
+            },
+            {
+                "edge": "(2.5, 1.1.9)",
+                "distance": 12040
+            },
+            {
+                "edge": "(2.6, 1.1.9)",
+                "distance": 18692
+            },
+            {
+                "edge": "(2.7, 1.1.9)",
+                "distance": 13589
+            },
+            {
+                "edge": "(2.8, 1.1.9)",
+                "distance": 12618
+            },
+            {
+                "edge": "(2.9, 1.1.9)",
+                "distance": 11782
+            },
+            {
+                "edge": "(2.10, 1.1.9)",
+                "distance": 14939
+            },
+            {
+                "edge": "(1.1.10, 1.1)",
+                "distance": 11014
+            },
+            {
+                "edge": "(1.1, 1.1.10)",
+                "distance": 11014
+            },
+            {
+                "edge": "(1.2, 1.1.10)",
+                "distance": 11152
+            },
+            {
+                "edge": "(1.3, 1.1.10)",
+                "distance": 11826
+            },
+            {
+                "edge": "(1.4, 1.1.10)",
+                "distance": 17352
+            },
+            {
+                "edge": "(1.1.10, 1.5)",
+                "distance": 12557
+            },
+            {
+                "edge": "(1.5, 1.1.10)",
+                "distance": 12557
+            },
+            {
+                "edge": "(1.1.10, 1.6)",
+                "distance": 14513
+            },
+            {
+                "edge": "(1.6, 1.1.10)",
+                "distance": 14513
+            },
+            {
+                "edge": "(1.1.10, 1.7)",
+                "distance": 17661
+            },
+            {
+                "edge": "(1.7, 1.1.10)",
+                "distance": 17661
+            },
+            {
+                "edge": "(1.1.10, 1.8)",
+                "distance": 13686
+            },
+            {
+                "edge": "(1.8, 1.1.10)",
+                "distance": 13686
+            },
+            {
+                "edge": "(1.1.10, 1.9)",
+                "distance": 16988
+            },
+            {
+                "edge": "(1.9, 1.1.10)",
+                "distance": 16988
+            },
+            {
+                "edge": "(1.1.10, 1.10)",
+                "distance": 15620
+            },
+            {
+                "edge": "(1.10, 1.1.10)",
+                "distance": 15620
+            },
+            {
+                "edge": "(1.1.10, 2.1)",
+                "distance": 16818
+            },
+            {
+                "edge": "(2.1, 1.1.10)",
+                "distance": 16818
+            },
+            {
+                "edge": "(1.1.10, 2.2)",
+                "distance": 12183
+            },
+            {
+                "edge": "(2.2, 1.1.10)",
+                "distance": 12183
+            },
+            {
+                "edge": "(2.3, 1.1.10)",
+                "distance": 14475
+            },
+            {
+                "edge": "(2.4, 1.1.10)",
+                "distance": 10982
+            },
+            {
+                "edge": "(1.1.10, 2.5)",
+                "distance": 15608
+            },
+            {
+                "edge": "(2.5, 1.1.10)",
+                "distance": 15608
+            },
+            {
+                "edge": "(2.6, 1.1.10)",
+                "distance": 12047
+            },
+            {
+                "edge": "(2.7, 1.1.10)",
+                "distance": 18376
+            },
+            {
+                "edge": "(2.8, 1.1.10)",
+                "distance": 11531
+            },
+            {
+                "edge": "(2.9, 1.1.10)",
+                "distance": 17717
+            },
+            {
+                "edge": "(2.10, 1.1.10)",
+                "distance": 18969
+            },
+            {
+                "edge": "(1.1, 1.2.1)",
+                "distance": 11129
+            },
+            {
+                "edge": "(1.2.1, 1.2)",
+                "distance": 10467
+            },
+            {
+                "edge": "(1.2, 1.2.1)",
+                "distance": 10467
+            },
+            {
+                "edge": "(1.2.1, 1.3)",
+                "distance": 13051
+            },
+            {
+                "edge": "(1.3, 1.2.1)",
+                "distance": 13051
+            },
+            {
+                "edge": "(1.2.1, 1.4)",
+                "distance": 13375
+            },
+            {
+                "edge": "(1.4, 1.2.1)",
+                "distance": 13375
+            },
+            {
+                "edge": "(1.5, 1.2.1)",
+                "distance": 12977
+            },
+            {
+                "edge": "(1.6, 1.2.1)",
+                "distance": 17461
+            },
+            {
+                "edge": "(1.7, 1.2.1)",
+                "distance": 15602
+            },
+            {
+                "edge": "(1.8, 1.2.1)",
+                "distance": 16583
+            },
+            {
+                "edge": "(1.9, 1.2.1)",
+                "distance": 13427
+            },
+            {
+                "edge": "(1.10, 1.2.1)",
+                "distance": 19474
+            },
+            {
+                "edge": "(2.1, 1.2.1)",
+                "distance": 16299
+            },
+            {
+                "edge": "(2.2, 1.2.1)",
+                "distance": 14807
+            },
+            {
+                "edge": "(1.2.1, 2.3)",
+                "distance": 12598
+            },
+            {
+                "edge": "(2.3, 1.2.1)",
+                "distance": 12598
+            },
+            {
+                "edge": "(1.2.1, 2.4)",
+                "distance": 11384
+            },
+            {
+                "edge": "(2.4, 1.2.1)",
+                "distance": 11384
+            },
+            {
+                "edge": "(2.5, 1.2.1)",
+                "distance": 12295
+            },
+            {
+                "edge": "(1.2.1, 2.6)",
+                "distance": 14709
+            },
+            {
+                "edge": "(2.6, 1.2.1)",
+                "distance": 14709
+            },
+            {
+                "edge": "(1.2.1, 2.7)",
+                "distance": 17950
+            },
+            {
+                "edge": "(2.7, 1.2.1)",
+                "distance": 17950
+            },
+            {
+                "edge": "(1.2.1, 2.8)",
+                "distance": 10678
+            },
+            {
+                "edge": "(2.8, 1.2.1)",
+                "distance": 10678
+            },
+            {
+                "edge": "(1.2.1, 2.9)",
+                "distance": 10243
+            },
+            {
+                "edge": "(2.9, 1.2.1)",
+                "distance": 10243
+            },
+            {
+                "edge": "(1.2.1, 2.10)",
+                "distance": 14411
+            },
+            {
+                "edge": "(2.10, 1.2.1)",
+                "distance": 14411
+            },
+            {
+                "edge": "(1.1, 1.2.2)",
+                "distance": 12864
+            },
+            {
+                "edge": "(1.2.2, 1.2)",
+                "distance": 13498
+            },
+            {
+                "edge": "(1.2, 1.2.2)",
+                "distance": 13498
+            },
+            {
+                "edge": "(1.2.2, 1.3)",
+                "distance": 13891
+            },
+            {
+                "edge": "(1.3, 1.2.2)",
+                "distance": 13891
+            },
+            {
+                "edge": "(1.2.2, 1.4)",
+                "distance": 13581
+            },
+            {
+                "edge": "(1.4, 1.2.2)",
+                "distance": 13581
+            },
+            {
+                "edge": "(1.5, 1.2.2)",
+                "distance": 18958
+            },
+            {
+                "edge": "(1.6, 1.2.2)",
+                "distance": 19714
+            },
+            {
+                "edge": "(1.7, 1.2.2)",
+                "distance": 13564
+            },
+            {
+                "edge": "(1.8, 1.2.2)",
+                "distance": 18734
+            },
+            {
+                "edge": "(1.9, 1.2.2)",
+                "distance": 18057
+            },
+            {
+                "edge": "(1.10, 1.2.2)",
+                "distance": 10049
+            },
+            {
+                "edge": "(2.1, 1.2.2)",
+                "distance": 17361
+            },
+            {
+                "edge": "(2.2, 1.2.2)",
+                "distance": 17943
+            },
+            {
+                "edge": "(1.2.2, 2.3)",
+                "distance": 13604
+            },
+            {
+                "edge": "(2.3, 1.2.2)",
+                "distance": 13604
+            },
+            {
+                "edge": "(1.2.2, 2.4)",
+                "distance": 14738
+            },
+            {
+                "edge": "(2.4, 1.2.2)",
+                "distance": 14738
+            },
+            {
+                "edge": "(2.5, 1.2.2)",
+                "distance": 17858
+            },
+            {
+                "edge": "(1.2.2, 2.6)",
+                "distance": 18022
+            },
+            {
+                "edge": "(2.6, 1.2.2)",
+                "distance": 18022
+            },
+            {
+                "edge": "(1.2.2, 2.7)",
+                "distance": 18254
+            },
+            {
+                "edge": "(2.7, 1.2.2)",
+                "distance": 18254
+            },
+            {
+                "edge": "(1.2.2, 2.8)",
+                "distance": 15139
+            },
+            {
+                "edge": "(2.8, 1.2.2)",
+                "distance": 15139
+            },
+            {
+                "edge": "(1.2.2, 2.9)",
+                "distance": 11646
+            },
+            {
+                "edge": "(2.9, 1.2.2)",
+                "distance": 11646
+            },
+            {
+                "edge": "(1.2.2, 2.10)",
+                "distance": 13262
+            },
+            {
+                "edge": "(2.10, 1.2.2)",
+                "distance": 13262
+            },
+            {
+                "edge": "(1.1, 1.2.3)",
+                "distance": 10794
+            },
+            {
+                "edge": "(1.2.3, 1.2)",
+                "distance": 10862
+            },
+            {
+                "edge": "(1.2, 1.2.3)",
+                "distance": 10862
+            },
+            {
+                "edge": "(1.2.3, 1.3)",
+                "distance": 12392
+            },
+            {
+                "edge": "(1.3, 1.2.3)",
+                "distance": 12392
+            },
+            {
+                "edge": "(1.2.3, 1.4)",
+                "distance": 12548
+            },
+            {
+                "edge": "(1.4, 1.2.3)",
+                "distance": 12548
+            },
+            {
+                "edge": "(1.5, 1.2.3)",
+                "distance": 11747
+            },
+            {
+                "edge": "(1.6, 1.2.3)",
+                "distance": 19541
+            },
+            {
+                "edge": "(1.7, 1.2.3)",
+                "distance": 15882
+            },
+            {
+                "edge": "(1.8, 1.2.3)",
+                "distance": 17646
+            },
+            {
+                "edge": "(1.9, 1.2.3)",
+                "distance": 13720
+            },
+            {
+                "edge": "(1.10, 1.2.3)",
+                "distance": 10877
+            },
+            {
+                "edge": "(2.1, 1.2.3)",
+                "distance": 12337
+            },
+            {
+                "edge": "(2.2, 1.2.3)",
+                "distance": 10943
+            },
+            {
+                "edge": "(1.2.3, 2.3)",
+                "distance": 10422
+            },
+            {
+                "edge": "(2.3, 1.2.3)",
+                "distance": 10422
+            },
+            {
+                "edge": "(1.2.3, 2.4)",
+                "distance": 14007
+            },
+            {
+                "edge": "(2.4, 1.2.3)",
+                "distance": 14007
+            },
+            {
+                "edge": "(2.5, 1.2.3)",
+                "distance": 16249
+            },
+            {
+                "edge": "(1.2.3, 2.6)",
+                "distance": 15175
+            },
+            {
+                "edge": "(2.6, 1.2.3)",
+                "distance": 15175
+            },
+            {
+                "edge": "(1.2.3, 2.7)",
+                "distance": 18640
+            },
+            {
+                "edge": "(2.7, 1.2.3)",
+                "distance": 18640
+            },
+            {
+                "edge": "(1.2.3, 2.8)",
+                "distance": 18213
+            },
+            {
+                "edge": "(2.8, 1.2.3)",
+                "distance": 18213
+            },
+            {
+                "edge": "(1.2.3, 2.9)",
+                "distance": 19440
+            },
+            {
+                "edge": "(2.9, 1.2.3)",
+                "distance": 19440
+            },
+            {
+                "edge": "(1.2.3, 2.10)",
+                "distance": 11475
+            },
+            {
+                "edge": "(2.10, 1.2.3)",
+                "distance": 11475
+            },
+            {
+                "edge": "(1.1, 1.2.4)",
+                "distance": 11138
+            },
+            {
+                "edge": "(1.2.4, 1.2)",
+                "distance": 16758
+            },
+            {
+                "edge": "(1.2, 1.2.4)",
+                "distance": 16758
+            },
+            {
+                "edge": "(1.2.4, 1.3)",
+                "distance": 19363
+            },
+            {
+                "edge": "(1.3, 1.2.4)",
+                "distance": 19363
+            },
+            {
+                "edge": "(1.2.4, 1.4)",
+                "distance": 11084
+            },
+            {
+                "edge": "(1.4, 1.2.4)",
+                "distance": 11084
+            },
+            {
+                "edge": "(1.5, 1.2.4)",
+                "distance": 15591
+            },
+            {
+                "edge": "(1.6, 1.2.4)",
+                "distance": 12885
+            },
+            {
+                "edge": "(1.7, 1.2.4)",
+                "distance": 12666
+            },
+            {
+                "edge": "(1.8, 1.2.4)",
+                "distance": 15850
+            },
+            {
+                "edge": "(1.9, 1.2.4)",
+                "distance": 11582
+            },
+            {
+                "edge": "(1.10, 1.2.4)",
+                "distance": 11413
+            },
+            {
+                "edge": "(2.1, 1.2.4)",
+                "distance": 10178
+            },
+            {
+                "edge": "(2.2, 1.2.4)",
+                "distance": 13951
+            },
+            {
+                "edge": "(1.2.4, 2.3)",
+                "distance": 17106
+            },
+            {
+                "edge": "(2.3, 1.2.4)",
+                "distance": 17106
+            },
+            {
+                "edge": "(1.2.4, 2.4)",
+                "distance": 15713
+            },
+            {
+                "edge": "(2.4, 1.2.4)",
+                "distance": 15713
+            },
+            {
+                "edge": "(2.5, 1.2.4)",
+                "distance": 12641
+            },
+            {
+                "edge": "(1.2.4, 2.6)",
+                "distance": 17910
+            },
+            {
+                "edge": "(2.6, 1.2.4)",
+                "distance": 17910
+            },
+            {
+                "edge": "(1.2.4, 2.7)",
+                "distance": 18544
+            },
+            {
+                "edge": "(2.7, 1.2.4)",
+                "distance": 18544
+            },
+            {
+                "edge": "(1.2.4, 2.8)",
+                "distance": 10625
+            },
+            {
+                "edge": "(2.8, 1.2.4)",
+                "distance": 10625
+            },
+            {
+                "edge": "(1.2.4, 2.9)",
+                "distance": 18876
+            },
+            {
+                "edge": "(2.9, 1.2.4)",
+                "distance": 18876
+            },
+            {
+                "edge": "(1.2.4, 2.10)",
+                "distance": 16048
+            },
+            {
+                "edge": "(2.10, 1.2.4)",
+                "distance": 16048
+            },
+            {
+                "edge": "(1.1, 1.2.5)",
+                "distance": 12813
+            },
+            {
+                "edge": "(1.2.5, 1.2)",
+                "distance": 16006
+            },
+            {
+                "edge": "(1.2, 1.2.5)",
+                "distance": 16006
+            },
+            {
+                "edge": "(1.2.5, 1.3)",
+                "distance": 17890
+            },
+            {
+                "edge": "(1.3, 1.2.5)",
+                "distance": 17890
+            },
+            {
+                "edge": "(1.2.5, 1.4)",
+                "distance": 10612
+            },
+            {
+                "edge": "(1.4, 1.2.5)",
+                "distance": 10612
+            },
+            {
+                "edge": "(1.5, 1.2.5)",
+                "distance": 14863
+            },
+            {
+                "edge": "(1.6, 1.2.5)",
+                "distance": 16845
+            },
+            {
+                "edge": "(1.7, 1.2.5)",
+                "distance": 14954
+            },
+            {
+                "edge": "(1.8, 1.2.5)",
+                "distance": 11369
+            },
+            {
+                "edge": "(1.9, 1.2.5)",
+                "distance": 14910
+            },
+            {
+                "edge": "(1.10, 1.2.5)",
+                "distance": 16937
+            },
+            {
+                "edge": "(2.1, 1.2.5)",
+                "distance": 10751
+            },
+            {
+                "edge": "(2.2, 1.2.5)",
+                "distance": 16492
+            },
+            {
+                "edge": "(1.2.5, 2.3)",
+                "distance": 13058
+            },
+            {
+                "edge": "(2.3, 1.2.5)",
+                "distance": 13058
+            },
+            {
+                "edge": "(1.2.5, 2.4)",
+                "distance": 13304
+            },
+            {
+                "edge": "(2.4, 1.2.5)",
+                "distance": 13304
+            },
+            {
+                "edge": "(2.5, 1.2.5)",
+                "distance": 18240
+            },
+            {
+                "edge": "(1.2.5, 2.6)",
+                "distance": 14731
+            },
+            {
+                "edge": "(2.6, 1.2.5)",
+                "distance": 14731
+            },
+            {
+                "edge": "(1.2.5, 2.7)",
+                "distance": 19825
+            },
+            {
+                "edge": "(2.7, 1.2.5)",
+                "distance": 19825
+            },
+            {
+                "edge": "(1.2.5, 2.8)",
+                "distance": 18599
+            },
+            {
+                "edge": "(2.8, 1.2.5)",
+                "distance": 18599
+            },
+            {
+                "edge": "(1.2.5, 2.9)",
+                "distance": 14515
+            },
+            {
+                "edge": "(2.9, 1.2.5)",
+                "distance": 14515
+            },
+            {
+                "edge": "(1.2.5, 2.10)",
+                "distance": 17652
+            },
+            {
+                "edge": "(2.10, 1.2.5)",
+                "distance": 17652
+            },
+            {
+                "edge": "(1.1, 1.2.6)",
+                "distance": 19228
+            },
+            {
+                "edge": "(1.2.6, 1.2)",
+                "distance": 13242
+            },
+            {
+                "edge": "(1.2, 1.2.6)",
+                "distance": 13242
+            },
+            {
+                "edge": "(1.2.6, 1.3)",
+                "distance": 15706
+            },
+            {
+                "edge": "(1.3, 1.2.6)",
+                "distance": 15706
+            },
+            {
+                "edge": "(1.2.6, 1.4)",
+                "distance": 19111
+            },
+            {
+                "edge": "(1.4, 1.2.6)",
+                "distance": 19111
+            },
+            {
+                "edge": "(1.5, 1.2.6)",
+                "distance": 14184
+            },
+            {
+                "edge": "(1.6, 1.2.6)",
+                "distance": 11380
+            },
+            {
+                "edge": "(1.7, 1.2.6)",
+                "distance": 16226
+            },
+            {
+                "edge": "(1.8, 1.2.6)",
+                "distance": 11190
+            },
+            {
+                "edge": "(1.9, 1.2.6)",
+                "distance": 16462
+            },
+            {
+                "edge": "(1.10, 1.2.6)",
+                "distance": 17607
+            },
+            {
+                "edge": "(2.1, 1.2.6)",
+                "distance": 11899
+            },
+            {
+                "edge": "(2.2, 1.2.6)",
+                "distance": 13960
+            },
+            {
+                "edge": "(1.2.6, 2.3)",
+                "distance": 14549
+            },
+            {
+                "edge": "(2.3, 1.2.6)",
+                "distance": 14549
+            },
+            {
+                "edge": "(1.2.6, 2.4)",
+                "distance": 17277
+            },
+            {
+                "edge": "(2.4, 1.2.6)",
+                "distance": 17277
+            },
+            {
+                "edge": "(2.5, 1.2.6)",
+                "distance": 11233
+            },
+            {
+                "edge": "(1.2.6, 2.6)",
+                "distance": 11284
+            },
+            {
+                "edge": "(2.6, 1.2.6)",
+                "distance": 11284
+            },
+            {
+                "edge": "(1.2.6, 2.7)",
+                "distance": 14607
+            },
+            {
+                "edge": "(2.7, 1.2.6)",
+                "distance": 14607
+            },
+            {
+                "edge": "(1.2.6, 2.8)",
+                "distance": 16313
+            },
+            {
+                "edge": "(2.8, 1.2.6)",
+                "distance": 16313
+            },
+            {
+                "edge": "(1.2.6, 2.9)",
+                "distance": 11785
+            },
+            {
+                "edge": "(2.9, 1.2.6)",
+                "distance": 11785
+            },
+            {
+                "edge": "(1.2.6, 2.10)",
+                "distance": 10694
+            },
+            {
+                "edge": "(2.10, 1.2.6)",
+                "distance": 10694
+            },
+            {
+                "edge": "(1.1, 1.2.7)",
+                "distance": 16695
+            },
+            {
+                "edge": "(1.2.7, 1.2)",
+                "distance": 17089
+            },
+            {
+                "edge": "(1.2, 1.2.7)",
+                "distance": 17089
+            },
+            {
+                "edge": "(1.2.7, 1.3)",
+                "distance": 17794
+            },
+            {
+                "edge": "(1.3, 1.2.7)",
+                "distance": 17794
+            },
+            {
+                "edge": "(1.2.7, 1.4)",
+                "distance": 19797
+            },
+            {
+                "edge": "(1.4, 1.2.7)",
+                "distance": 19797
+            },
+            {
+                "edge": "(1.5, 1.2.7)",
+                "distance": 19480
+            },
+            {
+                "edge": "(1.6, 1.2.7)",
+                "distance": 19433
+            },
+            {
+                "edge": "(1.7, 1.2.7)",
+                "distance": 16191
+            },
+            {
+                "edge": "(1.8, 1.2.7)",
+                "distance": 14010
+            },
+            {
+                "edge": "(1.9, 1.2.7)",
+                "distance": 17311
+            },
+            {
+                "edge": "(1.10, 1.2.7)",
+                "distance": 14584
+            },
+            {
+                "edge": "(2.1, 1.2.7)",
+                "distance": 13154
+            },
+            {
+                "edge": "(2.2, 1.2.7)",
+                "distance": 12876
+            },
+            {
+                "edge": "(1.2.7, 2.3)",
+                "distance": 11385
+            },
+            {
+                "edge": "(2.3, 1.2.7)",
+                "distance": 11385
+            },
+            {
+                "edge": "(1.2.7, 2.4)",
+                "distance": 13986
+            },
+            {
+                "edge": "(2.4, 1.2.7)",
+                "distance": 13986
+            },
+            {
+                "edge": "(2.5, 1.2.7)",
+                "distance": 12359
+            },
+            {
+                "edge": "(1.2.7, 2.6)",
+                "distance": 12275
+            },
+            {
+                "edge": "(2.6, 1.2.7)",
+                "distance": 12275
+            },
+            {
+                "edge": "(1.2.7, 2.7)",
+                "distance": 14656
+            },
+            {
+                "edge": "(2.7, 1.2.7)",
+                "distance": 14656
+            },
+            {
+                "edge": "(1.2.7, 2.8)",
+                "distance": 13202
+            },
+            {
+                "edge": "(2.8, 1.2.7)",
+                "distance": 13202
+            },
+            {
+                "edge": "(1.2.7, 2.9)",
+                "distance": 14513
+            },
+            {
+                "edge": "(2.9, 1.2.7)",
+                "distance": 14513
+            },
+            {
+                "edge": "(1.2.7, 2.10)",
+                "distance": 10305
+            },
+            {
+                "edge": "(2.10, 1.2.7)",
+                "distance": 10305
+            },
+            {
+                "edge": "(1.1, 1.2.8)",
+                "distance": 12545
+            },
+            {
+                "edge": "(1.2.8, 1.2)",
+                "distance": 11424
+            },
+            {
+                "edge": "(1.2, 1.2.8)",
+                "distance": 11424
+            },
+            {
+                "edge": "(1.2.8, 1.3)",
+                "distance": 19992
+            },
+            {
+                "edge": "(1.3, 1.2.8)",
+                "distance": 19992
+            },
+            {
+                "edge": "(1.2.8, 1.4)",
+                "distance": 11908
+            },
+            {
+                "edge": "(1.4, 1.2.8)",
+                "distance": 11908
+            },
+            {
+                "edge": "(1.5, 1.2.8)",
+                "distance": 13745
+            },
+            {
+                "edge": "(1.6, 1.2.8)",
+                "distance": 11103
+            },
+            {
+                "edge": "(1.7, 1.2.8)",
+                "distance": 16722
+            },
+            {
+                "edge": "(1.8, 1.2.8)",
+                "distance": 11848
+            },
+            {
+                "edge": "(1.9, 1.2.8)",
+                "distance": 19525
+            },
+            {
+                "edge": "(1.10, 1.2.8)",
+                "distance": 17619
+            },
+            {
+                "edge": "(2.1, 1.2.8)",
+                "distance": 16684
+            },
+            {
+                "edge": "(2.2, 1.2.8)",
+                "distance": 19962
+            },
+            {
+                "edge": "(1.2.8, 2.3)",
+                "distance": 11679
+            },
+            {
+                "edge": "(2.3, 1.2.8)",
+                "distance": 11679
+            },
+            {
+                "edge": "(1.2.8, 2.4)",
+                "distance": 17994
+            },
+            {
+                "edge": "(2.4, 1.2.8)",
+                "distance": 17994
+            },
+            {
+                "edge": "(2.5, 1.2.8)",
+                "distance": 14704
+            },
+            {
+                "edge": "(1.2.8, 2.6)",
+                "distance": 10253
+            },
+            {
+                "edge": "(2.6, 1.2.8)",
+                "distance": 10253
+            },
+            {
+                "edge": "(1.2.8, 2.7)",
+                "distance": 15252
+            },
+            {
+                "edge": "(2.7, 1.2.8)",
+                "distance": 15252
+            },
+            {
+                "edge": "(1.2.8, 2.8)",
+                "distance": 16699
+            },
+            {
+                "edge": "(2.8, 1.2.8)",
+                "distance": 16699
+            },
+            {
+                "edge": "(1.2.8, 2.9)",
+                "distance": 19287
+            },
+            {
+                "edge": "(2.9, 1.2.8)",
+                "distance": 19287
+            },
+            {
+                "edge": "(1.2.8, 2.10)",
+                "distance": 16148
+            },
+            {
+                "edge": "(2.10, 1.2.8)",
+                "distance": 16148
+            },
+            {
+                "edge": "(1.1, 1.2.9)",
+                "distance": 12819
+            },
+            {
+                "edge": "(1.2.9, 1.2)",
+                "distance": 12242
+            },
+            {
+                "edge": "(1.2, 1.2.9)",
+                "distance": 12242
+            },
+            {
+                "edge": "(1.2.9, 1.3)",
+                "distance": 11281
+            },
+            {
+                "edge": "(1.3, 1.2.9)",
+                "distance": 11281
+            },
+            {
+                "edge": "(1.2.9, 1.4)",
+                "distance": 15106
+            },
+            {
+                "edge": "(1.4, 1.2.9)",
+                "distance": 15106
+            },
+            {
+                "edge": "(1.5, 1.2.9)",
+                "distance": 17464
+            },
+            {
+                "edge": "(1.6, 1.2.9)",
+                "distance": 16346
+            },
+            {
+                "edge": "(1.7, 1.2.9)",
+                "distance": 19275
+            },
+            {
+                "edge": "(1.8, 1.2.9)",
+                "distance": 10259
             },
             {
                 "edge": "(1.9, 1.2.9)",
-                "distance": 11053
-            },
-            {
-                "edge": "(1.2.9, 1.10)",
-                "distance": 14696
+                "distance": 17282
             },
             {
                 "edge": "(1.10, 1.2.9)",
-                "distance": 14696
-            },
-            {
-                "edge": "(1.2.9, 2.1)",
-                "distance": 12267
+                "distance": 10640
             },
             {
                 "edge": "(2.1, 1.2.9)",
-                "distance": 12267
+                "distance": 13965
             },
             {
                 "edge": "(2.2, 1.2.9)",
-                "distance": 13037
+                "distance": 16104
             },
             {
                 "edge": "(1.2.9, 2.3)",
-                "distance": 17136
+                "distance": 10248
             },
             {
                 "edge": "(2.3, 1.2.9)",
-                "distance": 17136
+                "distance": 10248
+            },
+            {
+                "edge": "(1.2.9, 2.4)",
+                "distance": 16270
             },
             {
                 "edge": "(2.4, 1.2.9)",
-                "distance": 17056
+                "distance": 16270
             },
             {
                 "edge": "(2.5, 1.2.9)",
-                "distance": 10494
+                "distance": 12134
             },
             {
                 "edge": "(1.2.9, 2.6)",
-                "distance": 16582
+                "distance": 14705
             },
             {
                 "edge": "(2.6, 1.2.9)",
-                "distance": 16582
+                "distance": 14705
             },
             {
                 "edge": "(1.2.9, 2.7)",
-                "distance": 17786
+                "distance": 19076
             },
             {
                 "edge": "(2.7, 1.2.9)",
-                "distance": 17786
+                "distance": 19076
+            },
+            {
+                "edge": "(1.2.9, 2.8)",
+                "distance": 17816
             },
             {
                 "edge": "(2.8, 1.2.9)",
-                "distance": 12117
+                "distance": 17816
+            },
+            {
+                "edge": "(1.2.9, 2.9)",
+                "distance": 19803
             },
             {
                 "edge": "(2.9, 1.2.9)",
-                "distance": 17272
+                "distance": 19803
             },
             {
                 "edge": "(1.2.9, 2.10)",
-                "distance": 10706
+                "distance": 13675
             },
             {
                 "edge": "(2.10, 1.2.9)",
-                "distance": 10706
+                "distance": 13675
             },
             {
                 "edge": "(1.1, 1.2.10)",
-                "distance": 15423
+                "distance": 10420
+            },
+            {
+                "edge": "(1.2.10, 1.2)",
+                "distance": 19611
             },
             {
                 "edge": "(1.2, 1.2.10)",
-                "distance": 14741
+                "distance": 19611
+            },
+            {
+                "edge": "(1.2.10, 1.3)",
+                "distance": 11212
             },
             {
                 "edge": "(1.3, 1.2.10)",
-                "distance": 12894
+                "distance": 11212
             },
             {
                 "edge": "(1.2.10, 1.4)",
-                "distance": 19746
+                "distance": 17798
             },
             {
                 "edge": "(1.4, 1.2.10)",
-                "distance": 19746
-            },
-            {
-                "edge": "(1.2.10, 1.5)",
-                "distance": 10656
+                "distance": 17798
             },
             {
                 "edge": "(1.5, 1.2.10)",
-                "distance": 10656
-            },
-            {
-                "edge": "(1.2.10, 1.6)",
-                "distance": 18267
+                "distance": 16621
             },
             {
                 "edge": "(1.6, 1.2.10)",
-                "distance": 18267
+                "distance": 18337
             },
             {
                 "edge": "(1.7, 1.2.10)",
-                "distance": 17113
+                "distance": 18316
             },
             {
                 "edge": "(1.8, 1.2.10)",
-                "distance": 10425
-            },
-            {
-                "edge": "(1.2.10, 1.9)",
-                "distance": 13301
+                "distance": 11169
             },
             {
                 "edge": "(1.9, 1.2.10)",
-                "distance": 13301
-            },
-            {
-                "edge": "(1.2.10, 1.10)",
-                "distance": 12189
+                "distance": 17669
             },
             {
                 "edge": "(1.10, 1.2.10)",
-                "distance": 12189
-            },
-            {
-                "edge": "(1.2.10, 2.1)",
-                "distance": 13569
+                "distance": 12869
             },
             {
                 "edge": "(2.1, 1.2.10)",
-                "distance": 13569
+                "distance": 17399
             },
             {
                 "edge": "(2.2, 1.2.10)",
-                "distance": 19373
+                "distance": 18778
             },
             {
                 "edge": "(1.2.10, 2.3)",
-                "distance": 17056
+                "distance": 13575
             },
             {
                 "edge": "(2.3, 1.2.10)",
-                "distance": 17056
+                "distance": 13575
+            },
+            {
+                "edge": "(1.2.10, 2.4)",
+                "distance": 19380
             },
             {
                 "edge": "(2.4, 1.2.10)",
-                "distance": 15293
+                "distance": 19380
             },
             {
                 "edge": "(2.5, 1.2.10)",
-                "distance": 17372
+                "distance": 13845
             },
             {
                 "edge": "(1.2.10, 2.6)",
-                "distance": 15062
+                "distance": 16008
             },
             {
                 "edge": "(2.6, 1.2.10)",
-                "distance": 15062
+                "distance": 16008
             },
             {
                 "edge": "(1.2.10, 2.7)",
-                "distance": 16262
+                "distance": 10518
             },
             {
                 "edge": "(2.7, 1.2.10)",
-                "distance": 16262
+                "distance": 10518
+            },
+            {
+                "edge": "(1.2.10, 2.8)",
+                "distance": 16596
             },
             {
                 "edge": "(2.8, 1.2.10)",
-                "distance": 19852
+                "distance": 16596
+            },
+            {
+                "edge": "(1.2.10, 2.9)",
+                "distance": 11713
             },
             {
                 "edge": "(2.9, 1.2.10)",
-                "distance": 16998
+                "distance": 11713
             },
             {
                 "edge": "(1.2.10, 2.10)",
-                "distance": 11416
+                "distance": 18697
             },
             {
                 "edge": "(2.10, 1.2.10)",
-                "distance": 11416
+                "distance": 18697
             },
             {
                 "edge": "(0.0, 1.1.1)",
-                "distance": 10876
+                "distance": 5014
             },
             {
                 "edge": "(0.0, 1.1.2)",
-                "distance": 9750
+                "distance": 8087
             },
             {
                 "edge": "(0.0, 1.1.3)",
-                "distance": 8188
+                "distance": 12425
             },
             {
                 "edge": "(0.0, 1.1.4)",
-                "distance": 7047
+                "distance": 9576
             },
             {
                 "edge": "(0.0, 1.1.5)",
-                "distance": 8463
+                "distance": 5364
             },
             {
                 "edge": "(0.0, 1.1.6)",
-                "distance": 7624
+                "distance": 9366
             },
             {
                 "edge": "(0.0, 1.1.7)",
-                "distance": 13943
+                "distance": 9986
             },
             {
                 "edge": "(0.0, 1.1.8)",
-                "distance": 10219
+                "distance": 9317
             },
             {
                 "edge": "(0.0, 1.1.9)",
-                "distance": 14468
+                "distance": 6036
             },
             {
                 "edge": "(0.0, 1.1.10)",
-                "distance": 6155
+                "distance": 10828
             },
             {
                 "edge": "(0.0, 1.2.1)",
-                "distance": 11880
+                "distance": 6875
             },
             {
                 "edge": "(0.0, 1.2.2)",
-                "distance": 10642
+                "distance": 10586
             },
             {
                 "edge": "(0.0, 1.2.3)",
-                "distance": 11167
+                "distance": 12596
             },
             {
                 "edge": "(0.0, 1.2.4)",
-                "distance": 11149
+                "distance": 11348
             },
             {
                 "edge": "(0.0, 1.2.5)",
-                "distance": 7644
+                "distance": 6414
             },
             {
                 "edge": "(0.0, 1.2.6)",
-                "distance": 14994
+                "distance": 7926
             },
             {
                 "edge": "(0.0, 1.2.7)",
-                "distance": 12863
+                "distance": 6975
             },
             {
                 "edge": "(0.0, 1.2.8)",
-                "distance": 6264
+                "distance": 8626
             },
             {
                 "edge": "(0.0, 1.2.9)",
-                "distance": 14014
+                "distance": 13726
             },
             {
                 "edge": "(0.0, 1.2.10)",
-                "distance": 14729
+                "distance": 14545
             },
             {
                 "edge": "(1.1, 0.0.0)",
-                "distance": 6969
+                "distance": 5404
             },
             {
                 "edge": "(1.2, 0.0.0)",
-                "distance": 13231
+                "distance": 9955
             },
             {
                 "edge": "(1.3, 0.0.0)",
-                "distance": 10171
+                "distance": 6871
             },
             {
                 "edge": "(1.4, 0.0.0)",
-                "distance": 5683
+                "distance": 14100
             },
             {
                 "edge": "(1.5, 0.0.0)",
-                "distance": 5784
+                "distance": 6131
             },
             {
                 "edge": "(1.6, 0.0.0)",
-                "distance": 13571
+                "distance": 6807
             },
             {
                 "edge": "(1.7, 0.0.0)",
-                "distance": 9954
+                "distance": 8071
             },
             {
                 "edge": "(1.8, 0.0.0)",
-                "distance": 10231
+                "distance": 5621
             },
             {
                 "edge": "(1.9, 0.0.0)",
-                "distance": 11772
+                "distance": 7425
             },
             {
                 "edge": "(1.10, 0.0.0)",
-                "distance": 9413
+                "distance": 13019
             },
             {
                 "edge": "(2.1, 0.0.0)",
-                "distance": 12887
+                "distance": 12823
             },
             {
                 "edge": "(2.2, 0.0.0)",
-                "distance": 5677
+                "distance": 7088
             },
             {
                 "edge": "(2.3, 0.0.0)",
-                "distance": 5181
+                "distance": 10043
             },
             {
                 "edge": "(2.4, 0.0.0)",
-                "distance": 8019
+                "distance": 12075
             },
             {
                 "edge": "(2.5, 0.0.0)",
-                "distance": 12872
+                "distance": 13406
             },
             {
                 "edge": "(2.6, 0.0.0)",
-                "distance": 9459
+                "distance": 13128
             },
             {
                 "edge": "(2.7, 0.0.0)",
-                "distance": 5337
+                "distance": 12876
             },
             {
                 "edge": "(2.8, 0.0.0)",
-                "distance": 6227
+                "distance": 5428
             },
             {
                 "edge": "(2.9, 0.0.0)",
-                "distance": 13311
+                "distance": 11377
             },
             {
                 "edge": "(2.10, 0.0.0)",
-                "distance": 12052
+                "distance": 14891
             },
             {
                 "edge": "(0.0.0, 0.0)",
@@ -2596,26 +2596,26 @@
                 "1.2.10": "B"
             },
             "kh": {
-                "2.6": "B",
-                "2.8": "A",
+                "1.9": "A",
+                "2.9": "B",
+                "2.8": "B",
+                "1.10": "A",
+                "1.6": "A",
                 "1.1": "A",
-                "1.9": "B",
-                "1.5": "B",
-                "2.3": "B",
-                "1.6": "B",
-                "1.2": "A",
                 "1.8": "A",
-                "1.4": "B",
-                "2.1": "B",
-                "2.7": "B",
-                "1.7": "A",
                 "2.5": "A",
+                "1.2": "B",
                 "2.2": "A",
-                "2.9": "A",
-                "1.10": "B",
+                "2.4": "B",
+                "2.1": "A",
+                "2.7": "B",
                 "2.10": "B",
-                "1.3": "A",
-                "2.4": "A"
+                "2.3": "B",
+                "1.7": "A",
+                "2.6": "B",
+                "1.3": "B",
+                "1.4": "B",
+                "1.5": "A"
             },
             "families": [
                 "A",
@@ -2626,8 +2626,8 @@
                 "B": 10
             },
             "kh_type_counts": {
-                "B": 10,
-                "A": 10
+                "A": 10,
+                "B": 10
             }
         }
     }
