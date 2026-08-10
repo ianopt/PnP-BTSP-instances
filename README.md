@@ -61,7 +61,7 @@ Five solution methods are implemented and benchmarked:
 ├── convert_to_tsplib.py             # Converts generated JSON instances to TSPLIB format
 ├── aggregate_results.py             # Aggregates per-run CSVs into summary Excel workbooks
 ├── exact_lp_relaxation_test.py      # LP relaxation / integrality gap diagnostic (see below)
-├── Experiment Results All Cases v2/  # Pre-generated instances and results shipped with the repo
+├── Experiment Results All Cases/  # Pre-generated instances and results shipped with the repo
 └── README.md
 ```
 
@@ -121,7 +121,7 @@ way to confirm your environment before launching the full suite.
 Edit the configuration block at the top of `run_single_instance.py`:
 
 ```python
-INPUT_FILE  = "Experiment Results All Cases v2/Case1/GR_1x2x5_KH_2x5/Run_1/input_GR_1x2x5_KH_2x5_Run_1.tsp"
+INPUT_FILE  = "Experiment Results All Cases/Case1/GR_1x2x5_KH_2x5/Run_1/input_GR_1x2x5_KH_2x5_Run_1.tsp"
 OUTPUT_FILE = "output_single_run.json"
 EXPERIMENT_CASE = 1   # 1 = BTSP-Full, 2 = BTSP-Single, 3 = BTSP-Cluster
 METHODS = ['nearest', '2-opt', 'q-learning', 'exact_cbc', 'exact_cplex']
@@ -141,7 +141,7 @@ already encoded in which edges exist in the instance's distance matrix.
 For a BTSP-Cluster instance, use:
 
 ```python
-INPUT_FILE = "Experiment Results All Cases v2/Case3/GR_1x2x5_KH_2x5/Run_1/input_GR_1x2x5_KH_2x5_Run_1.json"
+INPUT_FILE = "Experiment Results All Cases/Case3/GR_1x2x5_KH_2x5/Run_1/input_GR_1x2x5_KH_2x5_Run_1.json"
 EXPERIMENT_CASE = 3
 METHODS = ['nearest', 'clustered-2-opt', 'exact_cbc']
 ```
@@ -162,7 +162,7 @@ METHODS_PER_CASE = {
 }
 N_RUNS = 10
 INSTANCE_CONFIGS = [ ... ]   # 18 sizes
-BASE_DIR = "Experiment Results All Cases v2"
+BASE_DIR = "Experiment Results All Cases"
 ```
 
 Then run:
@@ -190,12 +190,11 @@ covers equal-set instances.
 ### Output structure
 
 ```
-Experiment Results All Cases v2/
+Experiment Results All Cases/
 ├── Case1/
 │   └── GR_1x2x5_KH_2x5/
 │       └── Run_1/
 │           ├── input_GR_1x2x5_KH_2x5_Run_1.json
-│           ├── input_GR_1x2x5_KH_2x5_Run_1.tsp
 │           ├── output_GR_1x2x5_KH_2x5_Run_1.json
 │           └── results_GR_1x2x5_KH_2x5_Run_1.csv
 ├── Case2/
@@ -219,7 +218,7 @@ cost/gap/time pivot table, a paper-table-formatted view, and a CBC-vs-CPLEX
 solver comparison with speedup ratios.
 
 The base directory constant in `aggregate_results.py` must match `BASE_DIR`
-in `test_env.py` (both default to `"Experiment Results All Cases v2"`).
+in `test_env.py` (both default to `"Experiment Results All Cases"`).
 
 ---
 
