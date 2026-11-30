@@ -3,10 +3,11 @@
 This repository contains the computational pipeline used to generate the
 experimental results (Sections 5–8) reported in:
 
-> K. Giannakos, D. Tsakoumis, G. Koronakos, S. Plitsos, P. Eirinakis,
-> G. Vivo, A. Nicotera. *"Optimizing robotic Pick-and-Place operations
-> and the application of RMS principles."* Submitted to the
-> *International Journal of Production Research* (IJPR), under review.
+> Giannakos, K., Tsakoumis, D., Koronakos, G., Plitsos, S., Eirinakis, P.,
+> Vivo, G., & Nicotera, A. (2026). Optimising robotic pick-and-place
+> operations and the application of RMS principles. *International Journal
+> of Production Research*, 1–26.
+> <https://doi.org/10.1080/00207543.2026.2738919>
 
 The industrial dataset and system description are available separately at
 [Zenodo](https://doi.org/10.5281/zenodo.17640037). This repository covers
@@ -305,5 +306,21 @@ header in each source file, or
 
 ## Citation
 
-If you use this code, please cite the paper referenced at the top of this
-README. A full citation will be added here once the manuscript is accepted.
+If you use this code, please cite:
+
+> Giannakos, K., Tsakoumis, D., Koronakos, G., Plitsos, S., Eirinakis, P.,
+> Vivo, G., & Nicotera, A. (2026). Optimising robotic pick-and-place
+> operations and the application of RMS principles. *International Journal
+> of Production Research*, 1–26.
+> <https://doi.org/10.1080/00207543.2026.2738919>
+
+```bibtex
+@article{giannakos2026optimising,
+  author  = {Giannakos, K. and Tsakoumis, D. and Koronakos, G. and Plitsos, S. and Eirinakis, P. and Vivo, G. and Nicotera, A.},
+  title   = {Optimising robotic pick-and-place operations and the application of {RMS} principles},
+  journal = {International Journal of Production Research},
+  year    = {2026},
+  pages   = {1--26},
+  doi     = {10.1080/00207543.2026.2738919}
+}
+```
